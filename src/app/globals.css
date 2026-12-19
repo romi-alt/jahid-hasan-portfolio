@@ -138,7 +138,7 @@
     .nav-toggle, .nav-cv-compact { display: none; }
   }
   .capsule { transition: background-color 300ms, border-color 300ms, box-shadow 300ms, color 300ms; backdrop-filter: blur(14px) saturate(140%); -webkit-backdrop-filter: blur(14px) saturate(140%); }
-  .site-header[data-tone="dark"] .capsule { background: rgb(7 26 16 / 0.5); border-color: rgb(255 255 255 / 0.14); color: white; }
+  .site-header[data-tone="dark"] .capsule { background: rgb(7 26 16 / 0.7); border-color: rgb(255 255 255 / 0.14); color: white; }
   .site-header[data-tone="dark"][data-scrolled="true"] .capsule,
   .site-header[data-tone="light"] .capsule { background: rgb(255 255 255 / 0.94); border-color: var(--color-line); color: var(--color-ink); box-shadow: 0 10px 30px -22px rgb(11 36 22 / 0.5); }
 

@@ -34,9 +34,9 @@ export function ResearchOrbit({ topics }: { topics: OrbitTopic[] }) {
   const t = topics[active];
   const onKey = (e: React.KeyboardEvent, i: number) => {
     const d = e.key === "ArrowRight" || e.key === "ArrowDown" ? 1 : e.key === "ArrowLeft" || e.key === "ArrowUp" ? -1 : 0;
-    if (!d) return;
+    if (!d && e.key !== "Home" && e.key !== "End") return;
     e.preventDefault();
-    const n = (i + d + topics.length) % topics.length;
+    const n = e.key === "Home" ? 0 : e.key === "End" ? topics.length - 1 : (i + d + topics.length) % topics.length;
     setActive(n);
     tabs.current[n]?.focus();
   };

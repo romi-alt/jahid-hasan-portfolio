@@ -123,6 +123,8 @@ test.describe("gallery lightbox", () => {
   test("touch swipe advances on mobile", async ({ page, isMobile }) => {
     test.skip(!isMobile, "touch only");
     await page.goto("/experience/");
+    // Session 01: experience galleries are collapsed in a <details> disclosure; open the first one.
+    await page.locator("details > summary").first().click();
     await page.getByRole("button", { name: /^Open image 1 of/ }).first().click();
     const dialog = page.getByRole("dialog");
     await expect(dialog.getByText(/^1 \//)).toBeVisible();

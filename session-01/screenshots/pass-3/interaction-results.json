@@ -1,0 +1,117 @@
+[
+ {
+  "check": "mobile menu opens (nav Mobile visible)",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "toggle aria-expanded=true",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "Escape closes mobile menu",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "menu link navigates and menu closes",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "orbit exposes 4 tabs",
+  "pass": true,
+  "detail": "n=4"
+ },
+ {
+  "check": "ArrowRight selects next tab",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "panel content changes",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "End selects last tab",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "Home selects first tab",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "experience gallery <details> opens",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "photo opens in dialog",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "Escape closes dialog",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "zoom200-1280 no horizontal scroll /",
+  "pass": true,
+  "detail": "overflow=0"
+ },
+ {
+  "check": "zoom200-1280 no horizontal scroll /research/",
+  "pass": true,
+  "detail": "overflow=0"
+ },
+ {
+  "check": "zoom200-1280 no horizontal scroll /publications/",
+  "pass": true,
+  "detail": "overflow=0"
+ },
+ {
+  "check": "zoom200-1280 no horizontal scroll /experience/",
+  "pass": true,
+  "detail": "overflow=0"
+ },
+ {
+  "check": "zoom200-1280 no horizontal scroll /contact/",
+  "pass": true,
+  "detail": "overflow=0"
+ },
+ {
+  "check": "zoom400-1280 no horizontal scroll /",
+  "pass": true,
+  "detail": "overflow=0"
+ },
+ {
+  "check": "zoom400-1280 no horizontal scroll /research/",
+  "pass": true,
+  "detail": "overflow=0"
+ },
+ {
+  "check": "zoom400-1280 no horizontal scroll /publications/",
+  "pass": true,
+  "detail": "overflow=0"
+ },
+ {
+  "check": "zoom400-1280 no horizontal scroll /experience/",
+  "pass": true,
+  "detail": "overflow=0"
+ },
+ {
+  "check": "zoom400-1280 no horizontal scroll /contact/",
+  "pass": true,
+  "detail": "overflow=0"
+ },
+ {
+  "check": "reduced motion: no infinite animations",
+  "pass": true,
+  "detail": "[]"
+ }
+]
