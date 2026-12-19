@@ -1,24 +1,22 @@
 # Project status
 
-**As of 19 December 2026:** the build is complete and tested locally. **Not deployed, not published, no accounts created, no emails sent.**
+**As of 19 December 2026 (Session 01 complete):** the build is complete and tested locally. **Not deployed, not published, no accounts created, no emails sent.**
 
 ## Done
 
-- [x] Audit of the original Google Site (8 pages, 79 unique images) and of the CV (DOCX), the application PDF and the certificates
-- [x] Reconciliation of conflicting facts; 22 discrepancies recorded (`private-source/audit/02-content-reconciliation.md`)
-- [x] Publication verified (OpenAlex and DOI); TSB2026 conference verified; ORCID and LinkedIn withheld until confirmed
-- [x] All 15 routes, plus sitemap, robots, web manifest and 404, as a static export
-- [x] One content source drives the pages, the HTML CV, the 3-page PDF CV, JSON-LD and BibTeX/RIS
-- [x] Original design system (no stock imagery, no fake metrics); OG card
-- [x] Redesign drawing on established lab sites: professional slate-indigo palette, affiliation masthead, research-framework figure, project tile grid and an "Approaches" section (all re-tested)
-- [x] Premium UI pass: card depth, grain-textured dark surfaces, arched hero portrait with a "Currently" card, credentials bar of real figures, scroll-in motion, contact panel and wordmark footer (re-tested: 221 passed, 0 failed)
-- [x] Security headers for Vercel, Netlify and Cloudflare, plus an nginx example; staging builds are noindex
-- [x] Privacy: private-source is git-ignored; a build-time privacy scan with a private denylist
-- [x] Tests: 10/10 unit; 221 passed / 0 failed e2e across Chromium, Firefox, WebKit and 2 mobile emulations; axe WCAG 2.2 A/AA clean
-- [x] Lighthouse lab data: mobile performance 91–98, desktop 100, accessibility 100, best practices 100
-- [x] Screenshots of every route on desktop and mobile
-- [x] Private manifests: `source-manifest.json` (SHA-256 checksums), `image-manifest.json` (86 images), `evidence-registry.json` (31 claims)
-- [x] Simulated supervisor reviews (3) and research-profile recommendations
+- [x] Audit of the original site and sources (46 issues, score 73/100); see `audit/` and `session-01/ISSUE-REGISTER-UPDATED.csv`
+- [x] **Session 01 redesign:** forest-green and lime identity (Manrope only), floating capsule header, dark footer, original path-traced DNA hero and orbit renders (`scripts/render-hero/`), six-section home page (-24% desktop / -29% mobile height), restyled inner pages
+- [x] **Academic corrections at source:** unverified funders removed; perch project neutral; identity "Animal Science & Transcriptomics"; tutor entry hidden; mentor period "2023 cohort"; recognition tiers; CV filtered; breeding shown as exposure and prospective interest only (`session-01/ACADEMIC-CORRECTIONS-LOG.md`)
+- [x] One content source drives pages, HTML CV, PDF CV, JSON-LD and BibTeX/RIS
+- [x] Review passes 1-3 with screenshots (`session-01/screenshots/`) and fixes for overflow, contrast, keyboard, text zoom and CV/404 headers
+- [x] Tests on the final build: lint 0 errors; tsc pass; unit 10/10; Playwright e2e on Chromium and mobile Chromium 112 passed, 8 skipped, 0 failed; live functional matrix 59/70 pass, 0 fail; axe 0 violations; 0 overflow at 320-1440 px (`session-01/QA-RESULTS.md`)
+- [x] Lighthouse lab (local): home mobile perf 100 median, LCP 0.82 s, CLS 0; accessibility and best practices 100 on all 13 runs
+- [x] Before/after comparisons and contact sheet (`session-01/comparisons/`)
+- [x] Security headers, noindex staging, privacy scan (generic rules; `private-source/` is git-ignored and not in this checkout)
+
+## Not verified
+- Firefox, WebKit and mobile WebKit e2e (browser download blocked this session; the pre-session baseline was 221 passed / 79 skipped over 5 projects)
+- External link reachability, screen readers, physical devices, field Core Web Vitals
 
 ## Blocked on Jahid (see `private-source/audit/05-information-needed.md`)
 

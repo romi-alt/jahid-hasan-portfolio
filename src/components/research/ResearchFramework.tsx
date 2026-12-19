@@ -15,7 +15,7 @@ function Node({ n }: { n: FrameworkNode }) {
         <span className={`inline-flex h-10 w-10 items-center justify-center rounded-full ${emerging ? "bg-white text-olive" : "bg-lime-soft text-forest-900"}`}>
           <Icon aria-hidden className="h-5 w-5" strokeWidth={1.6} />
         </span>
-        <span className={`text-[0.6875rem] font-semibold uppercase tracking-[0.12em] ${emerging ? "text-olive" : "text-leaf"}`}>{n.kind}</span>
+        <span className={`text-[0.75rem] font-semibold uppercase tracking-[0.12em] ${emerging ? "text-olive" : "text-leaf"}`}>{n.kind}</span>
       </div>
       <h3 className="mt-5 text-[1.3rem] font-medium leading-snug tracking-[-0.015em] text-ink">{n.title}</h3>
       <p className="mt-3 text-[0.9375rem] leading-relaxed text-muted">{n.text}</p>

@@ -85,9 +85,9 @@
   .lead { font-size: var(--text-lead); line-height: var(--text-lead--line-height); font-weight: 400; letter-spacing: -0.015em; }
   .meta { font-size: 0.8125rem; letter-spacing: 0.01em; color: var(--color-muted); }
   .on-dark .meta { color: var(--color-on-dark-muted); }
-  .prose-academic { font-size: 1.0625rem; line-height: 1.75; color: var(--color-ink); max-width: 65ch; }
+  .prose-academic { font-size: 1.0625rem; line-height: 1.75; color: var(--color-ink); max-width: 56ch; }
   .prose-academic p + p { margin-top: 1.1em; }
-  .measure { max-width: 65ch; }
+  .measure { max-width: 56ch; }
 
   .link-text { color: var(--color-leaf); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; text-decoration-color: color-mix(in oklab, currentColor 40%, transparent); transition: text-decoration-color 200ms, color 200ms; }
   .link-text:hover { text-decoration-color: currentColor; color: var(--color-leaf-dark); }

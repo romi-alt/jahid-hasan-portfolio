@@ -319,7 +319,7 @@
   "feature": "Visible focus indicator",
   "steps": "Tab to first primary nav link and read outline",
   "expected": "Non-none outline/box-shadow",
-  "actual": "Research: outline solid 2px rgb(49, 49, 223)",
+  "actual": "Research: outline solid 2px rgb(255, 255, 255)",
   "result": "PASS",
   "severity": "—"
  },

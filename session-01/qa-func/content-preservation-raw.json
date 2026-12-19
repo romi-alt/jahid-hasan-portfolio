@@ -1,0 +1,130 @@
+{
+ "total": 825,
+ "found": 723,
+ "missing": {
+  "/": [
+   "Open to doctoral opportunities",
+   "Animal Genomics & Comparative Transcriptomics",
+   "I study how environmental stress and reproductive biology shape gene expression in animals. My MSc thesis uses RNA-seq to ask whether heat exposure and antioxidant supplementation in breeder hens change gene expression in the liver of their offspring.",
+   "MSc Researcher, Suranaree University of Technology, Thailand",
+   "ResearchGate (opens in a new tab)",
+   "Online CV",
+   "In the field, Bangladesh",
+   "MSc GPA (of 4.00)Coursework complete",
+   "BSc CGPA (of 4.00)Animal Husbandry, PSTU",
+   "Peer-reviewed articleMalaysian Animal Husbandry Journal",
+   "Oral presentationKhon Kaen University, Thailand",
+   "01Current research",
+   "Understanding gene expression under environmental stress",
+   "Why it matters",
+   "My role",
+   "02Research framework",
+   "Where my work sits",
+   "03Selected research",
+   "Projects and contributions",
+   "A survey-based study comparing the costs and returns of Black Bengal goat rearing before and during the COVID-19 pandemic. Published in the Malaysian Animal Husbandry Journal (2022), with Jahid Hasan as third author.",
+   "04Selected publication",
+   "Peer-reviewed article",
+   "Conference presentation: oral presentation at TSB2026, Khon Kaen, Thailand (November 2026). Publications and presentations",
+   "05Laboratory & computational experience",
+   "Methods I have used in research",
+   "Grouped by where I have actually used them. Each skill is linked to the project or role it comes from on the experience page.",
+   "RNA extraction · RNA quality and quantity assessment · DNA extraction · cDNA synthesis · PCR and RT-qPCR · Agarose gel electrophoresis",
+   "Read quality control — FastQC, MultiQC · Alignment — HISAT2 · Alignment file processing — SAMtools · Read counting — featureCounts · Differential gene expression · Gene Ontology and KEGG enrichment",
+   "R for expression analysis · Experimental design in animal science · Research methodology · Omics and systems biology · Survey data and cost–benefit analysis",
+   "Gonadal sampling and histology · Ovary collection, follicle aspiration and grading · Light microscopy · Semen collection, evaluation and preservation · Computer-assisted sperm analysis (CASA) · Sheep and goat management",
+   "Laboratory teaching · Youth mentoring and team guidance · Project management and grant-proposal writing · Scientific seminars and presentations · Microsoft Office",
+   "06Academic journey",
+   "From animal husbandry to transcriptomics",
+   "In progress — coursework complete, thesis in progress. Education and coursework",
+   "Suranaree University of Technology · GPA 4.00, thesis in progress",
+   "Teaching Assistant, molecular genetics laboratory",
+   "2023 – 2024",
+   "Mentor, imaGen Ventures Youth Challenge",
+   "Generation Unlimited · UNICEF Bangladesh",
+   "Internship, Artificial Insemination Section",
+   "First journal article published",
+   "07Beyond research",
+   "Looking closely, outdoors and with others",
+   "I hike and photograph wildlife — insects, birds and landscapes — and I have mentored young innovators through the imaGen Ventures Youth Challenge run with Generation Unlimited and UNICEF Bangladesh.",
+   "08Contact",
+   "I welcome conversations about animal genomics, transcriptomics, molecular biology and opportunities for doctoral research."
+  ],
+  "/research/": [
+   "Animal genomics · Comparative transcriptomics · Molecular genetics · Gene expression · Environmental stress biology",
+   "Reproductive biology · Animal biotechnology · Bioinformatics · Functional genomics · Molecular physiology",
+   "Emerging interests — not yet practised",
+   "Approaches",
+   "Nucleic-acid work from tissue to qPCR validation.",
+   "RNA-seq processing and interpretation, and statistics in R.",
+   "Reproductive and animal work",
+   "Tissue collection, histology and semen evaluation in livestock and fish.",
+   "Each method is linked to the project or role where I used it: see the evidence.",
+   "Funding",
+   "Suranaree University Research Committee",
+   "A survey-based study comparing the costs and returns of Black Bengal goat rearing before and during the COVID-19 pandemic. Published in the Malaysian Animal Husbandry Journal (2022), with Jahid Hasan as third author."
+  ],
+  "/research/poultry-liver-transcriptome-heat-stress/": [
+   "Funding",
+   "Suranaree University Research Committee"
+  ],
+  "/research/climbing-perch-gonad-transcriptomics/": [
+   "Ongoing — research project",
+   "Since 2025",
+   "My role covered the full workflow: sample collection, RNA extraction, RNA-seq data analysis, differential expression and functional pathway analysis, together with histological examination of gonadal tissue."
+  ],
+  "/research/whey-drinks-dairy-by-products/": [
+   "Funding",
+   "The project was reported as funded by UNICEF."
+  ],
+  "/education/": [
+   "CurrentAnimal genomics · Comparative transcriptomics · Molecular genetics · Gene expression · Environmental stress biology",
+   "RelatedReproductive biology · Animal biotechnology · Bioinformatics · Functional genomics · Molecular physiology",
+   "IELTS — overall band 7.0November 2023 · L 8.0 · R 7.0 · S 7.0 · W 6.5"
+  ],
+  "/experience/": [
+   "Positions, training and responsibilities in chronological order within each area. Dates are as recorded in my CV and original records.",
+   "01 Research",
+   "02 Teaching",
+   "03 Training",
+   "04 Competencies",
+   "05 Leadership & mentoring",
+   "Suranaree University of Technology — School of Animal Technology and Innovation",
+   "Bangladesh Agricultural University — Reproductive Biotechnology Laboratory",
+   "Suranaree University of Technology — Undergraduate molecular genetics laboratory",
+   "Dates not specified",
+   "Private Tutor",
+   "Independent tutoring",
+   "Tutoring pre-algebra, statistics, biology and chemistry",
+   "Central Cattle Breeding and Dairy Farm — Artificial Insemination Section",
+   "Each competency lists the project, role or course where I used it. I have not rated my proficiency; the evidence is the better guide.",
+   "Reproductive biotechnology in goats · Gonadal transcriptomics of the climbing perch",
+   "Listed in CV",
+   "September 2023 – September 2024",
+   "Generation Unlimited and UNICEF Bangladesh — imaGen Ventures Youth Challenge 2023",
+   "Dhaka Divisional Students Welfare Association — Patuakhali Science and Technology University"
+  ],
+  "/recognition/": [
+   "Research presentations"
+  ],
+  "/about/": [
+   "Established",
+   "Animal genomics, Comparative transcriptomics, Molecular genetics, Gene expression, Environmental stress biology",
+   "Reproductive biology, Animal biotechnology, Bioinformatics, Functional genomics, Molecular physiology"
+  ],
+  "/contact/": [
+   "I welcome conversations about animal genomics, transcriptomics, molecular biology and opportunities for doctoral research."
+  ],
+  "/cv/": [
+   "MSc Researcher · Animal Genomics & Comparative Transcriptomics",
+   "Animal genomics · Comparative transcriptomics · Molecular genetics · Gene expression · Environmental stress biology. Related: reproductive biology, animal biotechnology, bioinformatics, functional genomics, molecular physiology. Developing interests: neurogenomics, molecular neurobiology and neuroendocrine responses to environmental stress.",
+   "MSc thesis · Suranaree University of Technology · Funded by Suranaree University Research Committee",
+   "Funded by UNICEF",
+   "Tutoring pre-algebra, statistics, biology and chemistry",
+   "Laboratory teaching; Youth mentoring and team guidance; Project management and grant-proposal writing; Scientific seminars and presentations; Microsoft Office",
+   "National Skill Standard Basic Course — Database Programming — Bangladesh Technical Education Board, Dhaka (2016), grade A+",
+   "Mentor, Generation Unlimited and UNICEF Bangladesh (imaGen Ventures Youth Challenge 2023) — September 2023 – September 2024",
+   "Photography: SunsGraphian Photography Carnival 2019 — Nominated Photographer (2019); 4th International Photography Exhibition 2019 (2019); Natore Photography & Art Exhibition 2019 (Season 2) (2019)"
+  ]
+ }
+}
