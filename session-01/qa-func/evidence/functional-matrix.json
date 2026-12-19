@@ -1,0 +1,632 @@
+[
+ {
+  "id": "T001",
+  "feature": "Direct load /",
+  "steps": "GET /",
+  "expected": "HTTP 200, one <h1>",
+  "actual": "HTTP 200, h1=1",
+  "result": "PASS",
+  "severity": "—"
+ },
+ {
+  "id": "T002",
+  "feature": "Direct load /research/",
+  "steps": "GET /research/",
+  "expected": "HTTP 200, one <h1>",
+  "actual": "HTTP 200, h1=1",
+  "result": "PASS",
+  "severity": "—"
+ },
+ {
+  "id": "T003",
+  "feature": "Direct load /research/poultry-liver-transcriptome-heat-stress/",
+  "steps": "GET /research/poultry-liver-transcriptome-heat-stress/",
+  "expected": "HTTP 200, one <h1>",
+  "actual": "HTTP 200, h1=1",
+  "result": "PASS",
+  "severity": "—"
+ },
+ {
+  "id": "T004",
+  "feature": "Direct load /research/climbing-perch-gonad-transcriptomics/",
+  "steps": "GET /research/climbing-perch-gonad-transcriptomics/",
+  "expected": "HTTP 200, one <h1>",
+  "actual": "HTTP 200, h1=1",
+  "result": "PASS",
+  "severity": "—"
+ },
+ {
+  "id": "T005",
+  "feature": "Direct load /research/goat-reproductive-biotechnology/",
+  "steps": "GET /research/goat-reproductive-biotechnology/",
+  "expected": "HTTP 200, one <h1>",
+  "actual": "HTTP 200, h1=1",
+  "result": "PASS",
+  "severity": "—"
+ },
+ {
+  "id": "T006",
+  "feature": "Direct load /research/covid-19-black-bengal-goat-farmers/",
+  "steps": "GET /research/covid-19-black-bengal-goat-farmers/",
+  "expected": "HTTP 200, one <h1>",
+  "actual": "HTTP 200, h1=1",
+  "result": "PASS",
+  "severity": "—"
+ },
+ {
+  "id": "T007",
+  "feature": "Direct load /research/whey-drinks-dairy-by-products/",
+  "steps": "GET /research/whey-drinks-dairy-by-products/",
+  "expected": "HTTP 200, one <h1>",
+  "actual": "HTTP 200, h1=1",
+  "result": "PASS",
+  "severity": "—"
+ },
+ {
+  "id": "T008",
+  "feature": "Direct load /publications/",
+  "steps": "GET /publications/",
+  "expected": "HTTP 200, one <h1>",
+  "actual": "HTTP 200, h1=1",
+  "result": "PASS",
+  "severity": "—"
+ },
+ {
+  "id": "T009",
+  "feature": "Direct load /experience/",
+  "steps": "GET /experience/",
+  "expected": "HTTP 200, one <h1>",
+  "actual": "HTTP 200, h1=1",
+  "result": "PASS",
+  "severity": "—"
+ },
+ {
+  "id": "T010",
+  "feature": "Direct load /education/",
+  "steps": "GET /education/",
+  "expected": "HTTP 200, one <h1>",
+  "actual": "HTTP 200, h1=1",
+  "result": "PASS",
+  "severity": "—"
+ },
+ {
+  "id": "T011",
+  "feature": "Direct load /recognition/",
+  "steps": "GET /recognition/",
+  "expected": "HTTP 200, one <h1>",
+  "actual": "HTTP 200, h1=1",
+  "result": "PASS",
+  "severity": "—"
+ },
+ {
+  "id": "T012",
+  "feature": "Direct load /photography/",
+  "steps": "GET /photography/",
+  "expected": "HTTP 200, one <h1>",
+  "actual": "HTTP 200, h1=1",
+  "result": "PASS",
+  "severity": "—"
+ },
+ {
+  "id": "T013",
+  "feature": "Direct load /about/",
+  "steps": "GET /about/",
+  "expected": "HTTP 200, one <h1>",
+  "actual": "HTTP 200, h1=1",
+  "result": "PASS",
+  "severity": "—"
+ },
+ {
+  "id": "T014",
+  "feature": "Direct load /cv/",
+  "steps": "GET /cv/",
+  "expected": "HTTP 200, one <h1>",
+  "actual": "HTTP 200, h1=1",
+  "result": "PASS",
+  "severity": "—"
+ },
+ {
+  "id": "T015",
+  "feature": "Direct load /contact/",
+  "steps": "GET /contact/",
+  "expected": "HTTP 200, one <h1>",
+  "actual": "HTTP 200, h1=1",
+  "result": "PASS",
+  "severity": "—"
+ },
+ {
+  "id": "T016",
+  "feature": "Internal links",
+  "steps": "Crawl all <a href> on 15 pages; request each unique target",
+  "expected": "All return 2xx",
+  "actual": "18 unique internal targets; broken: none",
+  "result": "PASS",
+  "severity": "—"
+ },
+ {
+  "id": "T017",
+  "feature": "In-page anchors",
+  "steps": "Check every #fragment link resolves to an element id",
+  "expected": "All fragments resolve",
+  "actual": "All resolved",
+  "result": "PASS",
+  "severity": "—"
+ },
+ {
+  "id": "T018",
+  "feature": "Download: CV PDF",
+  "steps": "GET /documents/jahid-hasan-academic-cv.pdf",
+  "expected": "200, application/pdf",
+  "actual": "HTTP 200, application/pdf, 220191 bytes",
+  "result": "PASS",
+  "severity": "—"
+ },
+ {
+  "id": "T019",
+  "feature": "Download: BibTeX",
+  "steps": "GET /citations/sharker2022covid.bib",
+  "expected": "200",
+  "actual": "HTTP 200, application/x-bibtex; charset=utf-8, 524 bytes",
+  "result": "PASS",
+  "severity": "—"
+ },
+ {
+  "id": "T020",
+  "feature": "Download: RIS",
+  "steps": "GET /citations/sharker2022covid.ris",
+  "expected": "200",
+  "actual": "HTTP 200, application/x-research-info-systems; charset=utf-8, 571 bytes",
+  "result": "PASS",
+  "severity": "—"
+ },
+ {
+  "id": "T021",
+  "feature": "Download: OG image",
+  "steps": "GET /og/og-default.png",
+  "expected": "200, image/png",
+  "actual": "HTTP 200, image/png, 598398 bytes",
+  "result": "PASS",
+  "severity": "—"
+ },
+ {
+  "id": "T022",
+  "feature": "Download: Web manifest",
+  "steps": "GET /manifest.webmanifest",
+  "expected": "200",
+  "actual": "HTTP 200, application/manifest+json, 228 bytes",
+  "result": "PASS",
+  "severity": "—"
+ },
+ {
+  "id": "T023",
+  "feature": "Download: sitemap.xml",
+  "steps": "GET /sitemap.xml",
+  "expected": "200, xml",
+  "actual": "HTTP 200, application/xml, 110 bytes",
+  "result": "PASS",
+  "severity": "—"
+ },
+ {
+  "id": "T024",
+  "feature": "Download: robots.txt",
+  "steps": "GET /robots.txt",
+  "expected": "200, text/plain",
+  "actual": "HTTP 200, text/plain, 27 bytes",
+  "result": "PASS",
+  "severity": "—"
+ },
+ {
+  "id": "T025",
+  "feature": "Header 'Download CV' link",
+  "steps": "Home → read header CV link href, request it",
+  "expected": "Points to the PDF and resolves",
+  "actual": "/documents/jahid-hasan-academic-cv.pdf → 200",
+  "result": "PASS",
+  "severity": "—"
+ },
+ {
+  "id": "T026",
+  "feature": "BibTeX content",
+  "steps": "Fetch .bib and check fields",
+  "expected": "Has @article, DOI, title, all 5 authors",
+  "actual": "@article{sharker2022covid, title = {{COVID-19 Effect on Net Income of Rural Black Bengal Goat Farmers of Bangladesh}}, author = {Sharker, Mizanur Rahm",
+  "result": "PASS",
+  "severity": "—"
+ },
+ {
+  "id": "T027",
+  "feature": "Invalid route",
+  "steps": "GET /no-such-page/",
+  "expected": "HTTP 404 with branded 404 page and a way home",
+  "actual": "HTTP 404, home links in main: 1",
+  "result": "PASS",
+  "severity": "—"
+ },
+ {
+  "id": "T028",
+  "feature": "Active nav indicator",
+  "steps": "Open /publications/ and read aria-current in primary nav",
+  "expected": "Publications has aria-current=page",
+  "actual": "aria-current on \"Publications\"",
+  "result": "PASS",
+  "severity": "—"
+ },
+ {
+  "id": "T029",
+  "feature": "Active nav on project detail",
+  "steps": "Open a /research/[slug]/ page",
+  "expected": "Research marked current",
+  "actual": "aria-current: [\"Research\"]",
+  "result": "PASS",
+  "severity": "—"
+ },
+ {
+  "id": "T030",
+  "feature": "Active nav for secondary pages",
+  "steps": "Open /education/ (not in primary nav)",
+  "expected": "Some visible indication of location",
+  "actual": "header aria-current count=2; breadcrumb present=true",
+  "result": "PASS",
+  "severity": "—"
+ },
+ {
+  "id": "T031",
+  "feature": "Sticky header",
+  "steps": "Scroll /experience/ to 3000px",
+  "expected": "Header remains visible at top",
+  "actual": "header top=0",
+  "result": "PASS",
+  "severity": "—"
+ },
+ {
+  "id": "T032",
+  "feature": "Back/forward",
+  "steps": "Home → Research → Publications, back, forward",
+  "expected": "URLs restore correctly",
+  "actual": "back→/research/, forward→/publications/",
+  "result": "PASS",
+  "severity": "—"
+ },
+ {
+  "id": "T033",
+  "feature": "Page refresh",
+  "steps": "Reload /research/poultry-…/",
+  "expected": "Same page, HTTP 200",
+  "actual": "HTTP 200",
+  "result": "PASS",
+  "severity": "—"
+ },
+ {
+  "id": "T034",
+  "feature": "Breadcrumbs",
+  "steps": "Inspect project detail page",
+  "expected": "Breadcrumb nav Home › Research › Project",
+  "actual": "Home Research Gonadal transcriptomics of the climbing perch",
+  "result": "PASS",
+  "severity": "—"
+ },
+ {
+  "id": "T035",
+  "feature": "Skip link",
+  "steps": "Home, press Tab once, Enter",
+  "expected": "Skip link visible on focus; focus moves to #main",
+  "actual": "first focus \"Skip to content\", visible=true, hash=#main",
+  "result": "PASS",
+  "severity": "—"
+ },
+ {
+  "id": "T036",
+  "feature": "Visible focus indicator",
+  "steps": "Tab to first primary nav link and read outline",
+  "expected": "Non-none outline/box-shadow",
+  "actual": "Research: outline solid 2px rgb(49, 49, 223)",
+  "result": "PASS",
+  "severity": "—"
+ },
+ {
+  "id": "T037",
+  "feature": "Keyboard tab order (home)",
+  "steps": "Tab 25 times on home; record focus sequence",
+  "expected": "Logical order: skip, brand, nav, CV, hero CTAs…",
+  "actual": "Skip to content › Jahid Hasan › Research › Publications › Experience › Education › About › Contact › Download CV › Explore research › Download CV › More about Jahid › All research › 01Poultry transcriptom › MSc thesis · OngoingPo › Read about the thesis › 10.26480/mahj.02.2022. › Read publication (PDF) › DOI › Copy citation (APA) › BibTeX › RIS › About this study → › Publications and prese › Education and coursewo",
+  "result": "PASS",
+  "severity": "—"
+ },
+ {
+  "id": "T038",
+  "feature": "Copy citation (APA)",
+  "steps": "/publications/ click 'Copy citation (APA)', read clipboard",
+  "expected": "Clipboard holds APA citation with DOI",
+  "actual": "Sharker, M. R., Chanda, T., Hasan, J., Debnath, G. K., & Ahmed, J. (2022). COVID-19 Effect on Net Income of Rural Black Bengal Goat Farmers of Bangladesh. Malay",
+  "result": "PASS",
+  "severity": "—"
+ },
+ {
+  "id": "T039",
+  "feature": "Copy email",
+  "steps": "Home contact panel: click 'Copy email address'",
+  "expected": "Clipboard holds the email and a status message is announced",
+  "actual": "clipboard=\"jahidhasanpstu44@gmail.com\", status=[\"Email address copied\"]",
+  "result": "PASS",
+  "severity": "—"
+ },
+ {
+  "id": "T040",
+  "feature": "mailto links",
+  "steps": "Collect mailto: hrefs on /contact/",
+  "expected": "mailto present, correct address (not opened)",
+  "actual": "mailto:jahidhasanpstu44@gmail.com",
+  "result": "PASS",
+  "severity": "—"
+ },
+ {
+  "id": "T041",
+  "feature": "Lightbox open",
+  "steps": "/photography/ click first image",
+  "expected": "Dialog opens with image, counter, close",
+  "actual": "open dialogs=1",
+  "result": "PASS",
+  "severity": "—"
+ },
+ {
+  "id": "T042",
+  "feature": "Lightbox next/prev keys",
+  "steps": "ArrowRight then ArrowLeft",
+  "expected": "Counter advances then returns",
+  "actual": "1 / 6 → 2 / 6 → 1 / 6",
+  "result": "PASS",
+  "severity": "—"
+ },
+ {
+  "id": "T043",
+  "feature": "Lightbox zoom",
+  "steps": "Click zoom button",
+  "expected": "aria-pressed toggles",
+  "actual": "aria-pressed=true",
+  "result": "PASS",
+  "severity": "—"
+ },
+ {
+  "id": "T044",
+  "feature": "Lightbox focus trap",
+  "steps": "Press Tab 8 times inside dialog",
+  "expected": "Focus never reaches page content behind the modal (wrap-around via document/browser chrome is allowed)",
+  "actual": "focus left dialog 0/8 times",
+  "result": "PASS",
+  "severity": "—"
+ },
+ {
+  "id": "T045",
+  "feature": "Lightbox Escape + focus return",
+  "steps": "Press Escape",
+  "expected": "Dialog closes; focus returns to the opening thumbnail",
+  "actual": "open=0; focus on \"Open image 1 of 6: A pale butterfly rest\"",
+  "result": "PASS",
+  "severity": "—"
+ },
+ {
+  "id": "T046",
+  "feature": "Lightbox swipe (mobile)",
+  "steps": "390px, open image, swipe left",
+  "expected": "Advances to next image",
+  "actual": "1 / 6 → 2 / 6",
+  "result": "PASS",
+  "severity": "—"
+ },
+ {
+  "id": "T047",
+  "feature": "Mobile menu open",
+  "steps": "390px home, tap menu button",
+  "expected": "Panel opens; aria-expanded=true; all 9 destinations + CV",
+  "actual": "aria-expanded=true, links=11",
+  "result": "PASS",
+  "severity": "—"
+ },
+ {
+  "id": "T048",
+  "feature": "Mobile menu Escape",
+  "steps": "Press Escape",
+  "expected": "Closes and focus returns to toggle",
+  "actual": "aria-expanded=false, focus on toggle=true",
+  "result": "PASS",
+  "severity": "—"
+ },
+ {
+  "id": "T049",
+  "feature": "Mobile menu navigates",
+  "steps": "Open menu, tap Education",
+  "expected": "Navigates; menu closed after navigation",
+  "actual": "url=/education/, expanded=false",
+  "result": "PASS",
+  "severity": "—"
+ },
+ {
+  "id": "T050",
+  "feature": "Mobile touch targets (primary controls)",
+  "steps": "390px: measure menu toggle and header CV control",
+  "expected": "≥ 44×44 px",
+  "actual": "menu toggle 44×44",
+  "result": "PASS",
+  "severity": "—"
+ },
+ {
+  "id": "T051",
+  "feature": "Header CV access on mobile",
+  "steps": "390px home: is a CV download visible in the header without opening the menu?",
+  "expected": "Visible CV control in header",
+  "actual": "visible=true (CV button is in the mobile header capsule)",
+  "result": "PASS",
+  "severity": "—"
+ },
+ {
+  "id": "T052",
+  "feature": "CV print stylesheet",
+  "steps": "/cv/ emulate print media",
+  "expected": "Site header/footer hidden; CV document visible",
+  "actual": "header visible=false, footer visible=false",
+  "result": "PASS",
+  "severity": "—"
+ },
+ {
+  "id": "T053",
+  "feature": "Reduced motion respected",
+  "steps": "Emulate prefers-reduced-motion: reduce on home; read animation-name of .reveal-scroll and ping dot",
+  "expected": "No scroll animation; ping hidden",
+  "actual": "reveal-scroll animations=; ping display=",
+  "result": "PASS",
+  "severity": "—"
+ },
+ {
+  "id": "T054",
+  "feature": "Resize text 200%",
+  "steps": "1280px viewport with html font-size 200%; check horizontal overflow on home, research, publications, education",
+  "expected": "No horizontal scrolling or clipped text",
+  "actual": "overflow px /:0 /research/:0 /publications/:0 /education/:0",
+  "result": "PASS",
+  "severity": "—"
+ },
+ {
+  "id": "T055",
+  "feature": "Text spacing (WCAG 1.4.12)",
+  "steps": "Inject line-height 1.5, letter 0.12em, word 0.16em, paragraph 2em on home & research at 390px",
+  "expected": "No overflow / clipping",
+  "actual": "overflow px /:0 /research/:0 /education/:0",
+  "result": "PASS",
+  "severity": "—"
+ },
+ {
+  "id": "T056",
+  "feature": "Reflow at 320 CSS px (1.4.10)",
+  "steps": "All pages at 320x568 (live)",
+  "expected": "No horizontal scroll",
+  "actual": "15 pages, overflow on 0",
+  "result": "PASS",
+  "severity": "—"
+ },
+ {
+  "id": "T057",
+  "feature": "Education coursework table scroll region",
+  "steps": "390px /education/: table region focusable & labelled",
+  "expected": "role=region with label and tabindex",
+  "actual": "regions=1",
+  "result": "PASS",
+  "severity": "—"
+ },
+ {
+  "id": "T058",
+  "feature": "Search",
+  "steps": "Inspect UI and source",
+  "expected": "—",
+  "actual": "Feature not implemented in this static portfolio",
+  "result": "NOT APPLICABLE",
+  "severity": "—"
+ },
+ {
+  "id": "T059",
+  "feature": "Publication filters",
+  "steps": "Inspect UI and source",
+  "expected": "—",
+  "actual": "Feature not implemented in this static portfolio",
+  "result": "NOT APPLICABLE",
+  "severity": "—"
+ },
+ {
+  "id": "T060",
+  "feature": "Sorting",
+  "steps": "Inspect UI and source",
+  "expected": "—",
+  "actual": "Feature not implemented in this static portfolio",
+  "result": "NOT APPLICABLE",
+  "severity": "—"
+ },
+ {
+  "id": "T061",
+  "feature": "Pagination",
+  "steps": "Inspect UI and source",
+  "expected": "—",
+  "actual": "Feature not implemented in this static portfolio",
+  "result": "NOT APPLICABLE",
+  "severity": "—"
+ },
+ {
+  "id": "T062",
+  "feature": "Contact form validation",
+  "steps": "Inspect UI and source",
+  "expected": "—",
+  "actual": "Feature not implemented in this static portfolio",
+  "result": "NOT APPLICABLE",
+  "severity": "—"
+ },
+ {
+  "id": "T063",
+  "feature": "Theme switching",
+  "steps": "Inspect UI and source",
+  "expected": "—",
+  "actual": "Feature not implemented in this static portfolio",
+  "result": "NOT APPLICABLE",
+  "severity": "—"
+ },
+ {
+  "id": "T064",
+  "feature": "Certificate download",
+  "steps": "Inspect UI and source",
+  "expected": "—",
+  "actual": "Feature not implemented in this static portfolio",
+  "result": "NOT APPLICABLE",
+  "severity": "—"
+ },
+ {
+  "id": "T065",
+  "feature": "Loading states (static export, no async data)",
+  "steps": "Inspect UI and source",
+  "expected": "—",
+  "actual": "Feature not implemented in this static portfolio",
+  "result": "NOT APPLICABLE",
+  "severity": "—"
+ },
+ {
+  "id": "T066",
+  "feature": "External links reachability",
+  "steps": "HEAD/GET each external link from the sandbox",
+  "expected": "2xx/3xx",
+  "actual": "See evidence/external-link-check.json (run separately with curl)",
+  "result": "PARTIAL",
+  "severity": "—"
+ },
+ {
+  "id": "T067",
+  "feature": "axe-core WCAG 2.2 A/AA + best-practice",
+  "steps": "32 page×viewport scans",
+  "expected": "0 violations",
+  "actual": "0 violation types in total; see evidence/axe-results.json",
+  "result": "PASS",
+  "severity": "—"
+ },
+ {
+  "id": "T068",
+  "feature": "Landscape phone 844×390",
+  "steps": "Load home in landscape",
+  "expected": "No overflow; header doesn't dominate",
+  "actual": "overflow 0px; see screenshot",
+  "result": "PASS",
+  "severity": "—"
+ },
+ {
+  "id": "T069",
+  "feature": "Firefox smoke",
+  "steps": "Load 15 routes in Firefox",
+  "expected": "All 200, no page errors",
+  "actual": "BLOCKED: browser binary not installable (download host not allowed by session network)",
+  "result": "BLOCKED",
+  "severity": "—"
+ },
+ {
+  "id": "T070",
+  "feature": "WebKit smoke",
+  "steps": "Load 15 routes in WebKit",
+  "expected": "All 200, no page errors",
+  "actual": "BLOCKED: browser binary not installable (download host not allowed by session network)",
+  "result": "BLOCKED",
+  "severity": "—"
+ }
+]

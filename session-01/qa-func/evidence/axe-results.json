@@ -1,0 +1,306 @@
+[
+ {
+  "route": "/",
+  "viewport": "1440",
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "nodes": 15
+   }
+  ],
+  "passes": 46
+ },
+ {
+  "route": "/research/",
+  "viewport": "1440",
+  "violations": [],
+  "incomplete": [],
+  "passes": 44
+ },
+ {
+  "route": "/research/poultry-liver-transcriptome-heat-stress/",
+  "viewport": "1440",
+  "violations": [],
+  "incomplete": [],
+  "passes": 45
+ },
+ {
+  "route": "/research/climbing-perch-gonad-transcriptomics/",
+  "viewport": "1440",
+  "violations": [],
+  "incomplete": [],
+  "passes": 44
+ },
+ {
+  "route": "/research/goat-reproductive-biotechnology/",
+  "viewport": "1440",
+  "violations": [],
+  "incomplete": [],
+  "passes": 45
+ },
+ {
+  "route": "/research/covid-19-black-bengal-goat-farmers/",
+  "viewport": "1440",
+  "violations": [],
+  "incomplete": [],
+  "passes": 45
+ },
+ {
+  "route": "/research/whey-drinks-dairy-by-products/",
+  "viewport": "1440",
+  "violations": [],
+  "incomplete": [],
+  "passes": 44
+ },
+ {
+  "route": "/publications/",
+  "viewport": "1440",
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "nodes": 7
+   }
+  ],
+  "passes": 43
+ },
+ {
+  "route": "/experience/",
+  "viewport": "1440",
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "nodes": 5
+   }
+  ],
+  "passes": 42
+ },
+ {
+  "route": "/education/",
+  "viewport": "1440",
+  "violations": [],
+  "incomplete": [],
+  "passes": 45
+ },
+ {
+  "route": "/recognition/",
+  "viewport": "1440",
+  "violations": [],
+  "incomplete": [],
+  "passes": 42
+ },
+ {
+  "route": "/photography/",
+  "viewport": "1440",
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "nodes": 8
+   }
+  ],
+  "passes": 42
+ },
+ {
+  "route": "/about/",
+  "viewport": "1440",
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "nodes": 3
+   }
+  ],
+  "passes": 43
+ },
+ {
+  "route": "/cv/",
+  "viewport": "1440",
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "nodes": 7
+   }
+  ],
+  "passes": 40
+ },
+ {
+  "route": "/contact/",
+  "viewport": "1440",
+  "violations": [],
+  "incomplete": [],
+  "passes": 42
+ },
+ {
+  "route": "/no-such-page/",
+  "viewport": "1440",
+  "violations": [],
+  "incomplete": [],
+  "passes": 37
+ },
+ {
+  "route": "/",
+  "viewport": "390",
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "nodes": 8
+   }
+  ],
+  "passes": 46
+ },
+ {
+  "route": "/research/",
+  "viewport": "390",
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "nodes": 1
+   }
+  ],
+  "passes": 44
+ },
+ {
+  "route": "/research/poultry-liver-transcriptome-heat-stress/",
+  "viewport": "390",
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "nodes": 1
+   }
+  ],
+  "passes": 45
+ },
+ {
+  "route": "/research/climbing-perch-gonad-transcriptomics/",
+  "viewport": "390",
+  "violations": [],
+  "incomplete": [],
+  "passes": 44
+ },
+ {
+  "route": "/research/goat-reproductive-biotechnology/",
+  "viewport": "390",
+  "violations": [],
+  "incomplete": [],
+  "passes": 45
+ },
+ {
+  "route": "/research/covid-19-black-bengal-goat-farmers/",
+  "viewport": "390",
+  "violations": [],
+  "incomplete": [],
+  "passes": 44
+ },
+ {
+  "route": "/research/whey-drinks-dairy-by-products/",
+  "viewport": "390",
+  "violations": [],
+  "incomplete": [],
+  "passes": 44
+ },
+ {
+  "route": "/publications/",
+  "viewport": "390",
+  "violations": [],
+  "incomplete": [],
+  "passes": 40
+ },
+ {
+  "route": "/experience/",
+  "viewport": "390",
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "nodes": 1
+   }
+  ],
+  "passes": 40
+ },
+ {
+  "route": "/education/",
+  "viewport": "390",
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "nodes": 14
+   }
+  ],
+  "passes": 45
+ },
+ {
+  "route": "/recognition/",
+  "viewport": "390",
+  "violations": [],
+  "incomplete": [],
+  "passes": 40
+ },
+ {
+  "route": "/photography/",
+  "viewport": "390",
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "nodes": 1
+   }
+  ],
+  "passes": 42
+ },
+ {
+  "route": "/about/",
+  "viewport": "390",
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "nodes": 3
+   }
+  ],
+  "passes": 43
+ },
+ {
+  "route": "/cv/",
+  "viewport": "390",
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "nodes": 1
+   }
+  ],
+  "passes": 42
+ },
+ {
+  "route": "/contact/",
+  "viewport": "390",
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "nodes": 1
+   }
+  ],
+  "passes": 39
+ },
+ {
+  "route": "/no-such-page/",
+  "viewport": "390",
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "nodes": 1
+   }
+  ],
+  "passes": 39
+ }
+]

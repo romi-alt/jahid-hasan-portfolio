@@ -68,7 +68,7 @@ export function SiteHeader() {
                       <Link
                         href={item.href}
                         aria-current={active ? "page" : undefined}
-                        className={`relative inline-flex min-h-10 items-center rounded-full px-3.5 text-[0.9375rem] transition-colors duration-200 ${active ? "font-semibold" : "opacity-80 hover:opacity-100"}`}
+                        className={`relative inline-flex min-h-10 items-center rounded-full px-3.5 text-[0.9375rem] transition-colors duration-200 ${active ? "font-semibold" : "hover:bg-current/10"}`}
                       >
                         {item.label}
                         <span aria-hidden className={`absolute inset-x-3.5 bottom-1.5 h-[2px] rounded-full bg-lime transition-transform duration-300 ${active ? "scale-x-100" : "scale-x-0"}`} />

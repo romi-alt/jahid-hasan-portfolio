@@ -98,12 +98,12 @@ export default function HomePage() {
       {/* ---------------- 02 MEET THE RESEARCHER ---------------- */}
       <section aria-labelledby="meet-title" className="overflow-x-clip bg-white py-24 md:py-32">
         <div className="container-page grid items-center gap-14 lg:grid-cols-12 lg:gap-16">
-          <div className="relative mx-auto w-full max-w-[26rem] lg:col-span-5">
+          <div className="relative mx-auto w-full max-w-[min(26rem,100%)] min-w-0 lg:col-span-5">
             <div aria-hidden className="ring-ticks absolute -inset-[7%] rounded-full" />
             <div aria-hidden className="absolute -inset-[2.5%] rounded-full border border-line" />
             <Picture id="portrait-field" sizes="(min-width: 1024px) 26rem, 80vw" aspect="1 / 1" className="!rounded-full" imgClassName="object-[42%_30%]" alt="Jahid Hasan holding a lamb in a rice field in Bangladesh" />
           </div>
-          <div className="lg:col-span-7">
+          <div className="min-w-0 lg:col-span-7">
             <SectionHeading eyebrow="Meet the researcher" id="meet-title" title="From animal husbandry to the molecular basis of adaptation" />
             <div className="measure mt-7 space-y-4 text-[1.0625rem] leading-relaxed text-ink">
               {profile.bioShort.map((p) => <p key={p}>{p}</p>)}
@@ -155,7 +155,7 @@ export default function HomePage() {
       {/* ---------------- 05 ACADEMIC JOURNEY ---------------- */}
       <section aria-labelledby="journey-title" className="border-y border-line bg-paper py-24 md:py-32">
         <div className="container-page grid gap-14 lg:grid-cols-12">
-          <div className="lg:col-span-6">
+          <div className="min-w-0 lg:col-span-6">
             <SectionHeading eyebrow="Academic journey" id="journey-title" title="Education and research experience" />
             <ol className="mt-10 border-l border-line-strong">
               {path.map((j, i) => (
@@ -192,7 +192,7 @@ export default function HomePage() {
       {/* ---------------- 06 FUTURE RESEARCH AND CONTACT ---------------- */}
       <section aria-labelledby="future-title" className="bg-lime-soft py-24 md:py-32">
         <div className="container-page grid gap-12 lg:grid-cols-12 lg:items-start">
-          <div className="lg:col-span-6">
+          <div className="min-w-0 lg:col-span-6">
             <SectionHeading eyebrow="Looking ahead" id="future-title" title="Doctoral research interests" />
             <p className="measure mt-7 text-[1.0625rem] leading-relaxed text-ink">{profile.futureDirection}</p>
             <p className="measure mt-4 text-[1.0625rem] leading-relaxed text-ink">{profile.seekingStatement}</p>
@@ -201,7 +201,7 @@ export default function HomePage() {
               <ul className="mt-3 flex flex-wrap gap-2">{profile.researchInterests.emerging.map((t) => <li key={t} className="chip">{t}</li>)}</ul>
             </div>
           </div>
-          <div className="on-dark rounded-[var(--radius-xl)] bg-forest-900 p-8 text-white md:p-11 lg:col-span-6">
+          <div className="on-dark rounded-[var(--radius-xl)] bg-forest-900 p-8 text-white md:p-11 min-w-0 lg:col-span-6">
             <p className="label">Contact</p>
             <h2 className="mt-5 text-[clamp(1.7rem,1.3rem+1.3vw,2.4rem)] font-light leading-tight tracking-[-0.03em]">Discuss doctoral research or collaboration</h2>
             <a href={`mailto:${contact.primaryEmail}`} className="mt-7 inline-flex min-h-11 items-center break-all text-xl text-lime underline decoration-lime/40 underline-offset-[6px] hover:decoration-lime md:text-2xl">{contact.primaryEmail}</a>

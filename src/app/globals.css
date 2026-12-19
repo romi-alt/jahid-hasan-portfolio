@@ -181,3 +181,9 @@
   .cv-h { break-after: avoid; }
   .cv-row { break-inside: avoid; }
 }
+
+/* Text-zoom safety (WCAG 1.4.4): 12-column layouts have 11 column gaps; rem-based gaps double with enlarged text and collapse every
+   track to 0. Column gaps in these grids are therefore viewport-relative and never grow with the root font size. */
+@media (min-width: 768px) {
+  .grid[class*="grid-cols-12"] { column-gap: min(2.5rem, 2.6vw) !important; }
+}

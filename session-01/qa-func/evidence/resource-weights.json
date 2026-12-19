@@ -1,0 +1,167 @@
+[
+ {
+  "route": "/",
+  "requests": 37,
+  "html": 14044,
+  "js": 130048,
+  "css": 12086,
+  "font": 24736,
+  "img": 60803,
+  "total": 288553,
+  "jsFiles": 9
+ },
+ {
+  "route": "/research/",
+  "requests": 37,
+  "html": 12144,
+  "js": 130048,
+  "css": 12086,
+  "font": 24736,
+  "img": 59895,
+  "total": 285745,
+  "jsFiles": 9
+ },
+ {
+  "route": "/research/poultry-liver-transcriptome-heat-stress/",
+  "requests": 39,
+  "html": 12345,
+  "js": 132743,
+  "css": 12086,
+  "font": 24736,
+  "img": 118833,
+  "total": 347579,
+  "jsFiles": 10
+ },
+ {
+  "route": "/research/climbing-perch-gonad-transcriptomics/",
+  "requests": 38,
+  "html": 10401,
+  "js": 132743,
+  "css": 12086,
+  "font": 24736,
+  "img": 122015,
+  "total": 348817,
+  "jsFiles": 10
+ },
+ {
+  "route": "/research/goat-reproductive-biotechnology/",
+  "requests": 44,
+  "html": 12149,
+  "js": 132743,
+  "css": 12086,
+  "font": 24736,
+  "img": 258053,
+  "total": 486603,
+  "jsFiles": 10
+ },
+ {
+  "route": "/research/covid-19-black-bengal-goat-farmers/",
+  "requests": 37,
+  "html": 11221,
+  "js": 132743,
+  "css": 12086,
+  "font": 24736,
+  "img": 71005,
+  "total": 298627,
+  "jsFiles": 10
+ },
+ {
+  "route": "/research/whey-drinks-dairy-by-products/",
+  "requests": 37,
+  "html": 8916,
+  "js": 132743,
+  "css": 12086,
+  "font": 24736,
+  "img": 79187,
+  "total": 304504,
+  "jsFiles": 10
+ },
+ {
+  "route": "/publications/",
+  "requests": 35,
+  "html": 9508,
+  "js": 130048,
+  "css": 12086,
+  "font": 24736,
+  "img": 19249,
+  "total": 242463,
+  "jsFiles": 9
+ },
+ {
+  "route": "/experience/",
+  "requests": 35,
+  "html": 15057,
+  "js": 130048,
+  "css": 12086,
+  "font": 24736,
+  "img": 19249,
+  "total": 248012,
+  "jsFiles": 9
+ },
+ {
+  "route": "/education/",
+  "requests": 40,
+  "html": 9365,
+  "js": 132743,
+  "css": 12086,
+  "font": 24736,
+  "img": 70259,
+  "total": 303475,
+  "jsFiles": 10
+ },
+ {
+  "route": "/recognition/",
+  "requests": 35,
+  "html": 10587,
+  "js": 130048,
+  "css": 12086,
+  "font": 24736,
+  "img": 19249,
+  "total": 243542,
+  "jsFiles": 9
+ },
+ {
+  "route": "/photography/",
+  "requests": 57,
+  "html": 11457,
+  "js": 130048,
+  "css": 12086,
+  "font": 24736,
+  "img": 492035,
+  "total": 717198,
+  "jsFiles": 9
+ },
+ {
+  "route": "/about/",
+  "requests": 36,
+  "html": 9566,
+  "js": 130048,
+  "css": 12086,
+  "font": 24736,
+  "img": 37363,
+  "total": 260635,
+  "jsFiles": 9
+ },
+ {
+  "route": "/cv/",
+  "requests": 34,
+  "html": 10529,
+  "js": 130048,
+  "css": 12086,
+  "font": 24736,
+  "img": 0,
+  "total": 224235,
+  "jsFiles": 9
+ },
+ {
+  "route": "/contact/",
+  "requests": 38,
+  "html": 7886,
+  "js": 130048,
+  "css": 12086,
+  "font": 24736,
+  "img": 19249,
+  "total": 246864,
+  "jsFiles": 9
+ }
+]
