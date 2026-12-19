@@ -21,9 +21,9 @@ export default function PhotographyPage() {
       <JsonLd data={breadcrumbLd([{ name: "Photography", path: "/photography/" }])} />
       <PageHeader eyebrow="Photography" title="Field notes in pictures" intro={photographyIntro}>
         <nav aria-label="Photo groups" className="mt-10">
-          <ul className="flex flex-wrap gap-x-6 gap-y-2 text-sm font-medium text-ink">
+          <ul className="flex flex-wrap gap-x-6 gap-y-2 text-sm font-medium text-white">
             {photographyGroups.map((g) => (<li key={g}><a className="underline-offset-4 hover:underline" href={`#${g.toLowerCase().replace(/\W+/g, "-")}`}>{g}</a></li>))}
-            {flickr && (<li><a className="underline-offset-4 hover:underline text-leaf" href={flickr.href} target="_blank" rel="me noopener">More on Flickr<span className="sr-only"> (opens in a new tab)</span></a></li>)}
+            {flickr && (<li><a className="underline-offset-4 hover:underline text-lime" href={flickr.href} target="_blank" rel="me noopener">More on Flickr<span className="sr-only"> (opens in a new tab)</span></a></li>)}
           </ul>
         </nav>
       </PageHeader>

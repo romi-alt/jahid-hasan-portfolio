@@ -96,7 +96,7 @@ export default function HomePage() {
       </section>
 
       {/* ---------------- 02 MEET THE RESEARCHER ---------------- */}
-      <section aria-labelledby="meet-title" className="bg-white py-24 md:py-32">
+      <section aria-labelledby="meet-title" className="overflow-x-clip bg-white py-24 md:py-32">
         <div className="container-page grid items-center gap-14 lg:grid-cols-12 lg:gap-16">
           <div className="relative mx-auto w-full max-w-[26rem] lg:col-span-5">
             <div aria-hidden className="ring-ticks absolute -inset-[7%] rounded-full" />
