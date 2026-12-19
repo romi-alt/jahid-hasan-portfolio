@@ -10,6 +10,8 @@ const eslintConfig = defineConfig([
     // Default ignores of eslint-config-next:
     ".next/**",
     "out/**",
+    "session-01/before-site/**",
+    "audit/**",
     "build/**",
     "next-env.d.ts",
   ]),
