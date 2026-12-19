@@ -1,0 +1,49 @@
+content_item,original_source,current_website,status,accuracy,required_action
+"MSc Animal Technology and Innovation, SUT (2025–ongoing), GPA 4.00",Google Site /academic; CVs; transcript,"/education/, home, CV: Feb 2025 – present, GPA 4.00/4.00, coursework complete",Fully transferred,Accurate (old site 'upto 4th semester' superseded by transcript),None
+"BSc Animal Husbandry, PSTU (2018–2023), CGPA 3.751",Google Site /academic; CVs; certificate,"/education/: Jan 2018 – Nov 2023, CGPA 3.751, certificate Jan 2024",Fully transferred,Accurate,None
+"HSC 2017, Abdul Kadir Molla City College, GPA 4.75",Google Site /academic; CVs,/education/ secondary block,Fully transferred,Accurate,None
+"SSC 2015, Chalakchar High School, GPA 5.00",Google Site /academic; CVs,/education/ secondary block,Fully transferred,Accurate,None
+Graduate coursework (10 courses + thesis + comprehensive exam),Transcript (private),/education/#coursework table,Fully transferred,Accurate; Thai trimester labels unexplained (AUD-038),Add term explanation
+IELTS 7.0 (Nov 2023),CVs,"/education/, CV",Fully transferred,Accurate but likely expired for 2027 intake,Add validity note / retake (AUD-019)
+MSc thesis: Liver transcriptome of offspring from antioxidant-fed heat-stressed breeder hens,Google Site /research-experience (April 2026–Ongoing); DOCX CV (04/2025),"/research/poultry-…/ 'MSc thesis, in progress' (no start date)",Partially transferred,Start date conflicting between sources; site neutral,Confirm start month (D01)
+Thesis funding: Suranaree University Research Committee,DOCX CV,"Project metadata 'Funding', JSON-LD funder, CV",Unverified,Exact grant name unconfirmed,Confirm or remove (AUD-003)
+Climbing perch gonadal transcriptomics,"Google Site (May 2025 – July 2026, 'Transcriptomic profiling reveals…'); CV (06/2025 – present, 'Gonadal sampling…')","/research/climbing-perch-…/ 'Ongoing', 'Since 2025', neutral title",Partially transferred,Status likely outdated; institution/PI missing,"Confirm status, dates, institution (AUD-002)"
+"Research assistantship, Reproductive Biotechnology Lab, BAU (Apr 2024 – Feb 2025)",DOCX CV; Google Site /laboratory-experience (activities without dates),"/research/goat-…/, /experience/ E02",Fully transferred,Dates from DOCX only,Confirm dates and permission (D08)
+COVID-19 effect on net income of Black Bengal goat farmers (MAHJ 2022),Google Site; CVs,"/publications/, /research/covid-…/, CV, BibTeX/RIS",Fully transferred,"Verified 19 Dec 2026 via Crossref API (title, 5 authors, 2(2):49–53, ISSN 2805-5500) and OpenAlex",None
+Whey drinks project (Dec 2022 – Jun 2023 / 11/2022 – 08/2023),Google Site; CV,/research/whey-…/ '2022 – 2023',Partially transferred,Funder 'UNICEF' unverified; 'commercial production' claim correctly removed,Evidence or remove funder (AUD-003)
+TSB2026 oral presentation,DOCX CV; conference site,"/publications/, /recognition/, home stats, CV",Partially transferred,Event verified; title/authors missing,Supply title & authors (AUD-001)
+MSc Researcher role (SUT),CVs,/experience/ E01,Fully transferred,Accurate,None
+"Teaching Assistant, molecular genetics lab, SUT (Mar 2025 – present)",DOCX CV,/experience/ E03,Fully transferred,Accurate per CV,None
+"Private tutoring (pre-algebra, statistics, biology, chemistry)",Google Site /experiences; CV,/experience/ E04 'Dates not specified',Fully transferred,Accurate; dates absent,Add dates or drop (AUD-037)
+"Internship, AI section, Central Cattle Breeding and Dairy Farm, Savar (2–8 Jul 2023)",CVs,/experience/ E05,Fully transferred,Accurate,None
+imaGen Ventures Youth Challenge 2022 participation,Certificate; Google Site,/recognition/ R03,Fully transferred,Accurate (participation),None
+imaGen 2022 'Champion' claim,CV,Not shown,Intentionally excluded (unverified),Certificate shows participation only,Send award evidence if it exists (D11)
+imaGen 2023 mentor,Google Site /imagen-… (3-day bootcamp); CV (Sep 2023 – Sep 2024),/experience/ E06 'September 2023 – September 2024',Partially transferred,Period may overstate a 3-day bootcamp,Confirm period (AUD-018)
+"Joint General Secretary, Dhaka Divisional Students Welfare Association",CVs,/experience/ E07,Fully transferred,Accurate per CV,None
+"Volunteer, Ucchash (since May 2019)",Google Site /experiences,/experience/ E08,Fully transferred,Accurate,None
+"Senior Executive Member, Young Photographer Panel of Bangladesh (since Jun 2019)",Google Site /experiences,/experience/ E09,Fully transferred,Accurate,None
+SUT Graduate International Scholarship 2025,CVs,"/recognition/ R01, education notes",Fully transferred,Per CV (no award letter seen),Optional: award letter
+Agricultural Olympiad 2020 round 1,CVs,/recognition/ R04,Fully transferred,Accurate,Consider demoting (AUD-013)
+Coursera: Chicken Behaviour and Welfare (Edinburgh),Certificate; Google Site /award-and-achievements,/recognition/ R05 + verify link (HTTP 200),Fully transferred,Verified; correctly labelled non-credit,None
+Coursera: Equine Welfare and Management (UC Davis),Certificate; Google Site,/recognition/ R06 + verify link (HTTP 200),Fully transferred,Verified,None
+Coursera: Dairy Production and Management (Penn State),Certificate; Google Site,/recognition/ R07 + verify link (HTTP 200),Fully transferred,Verified,None
+BTEB Database Programming certificate (2016),Certificate (contains identifiers),/recognition/ R08 (text only),Fully transferred,Accurate; image withheld for privacy,Consider dropping from academic view
+Photography: SunsGraphian 2019 nominated photographer,Certificate,/recognition/ R09,Fully transferred,Accurate,None
+Photography: 4th International Photography Exhibition 2019,CVs,/recognition/ R10 (issuer 'India'),Fully transferred,Issuer vague,Name organiser or drop
+Photography: Natore Photography & Art Exhibition 2019,Certificate,/recognition/ R11,Fully transferred,Accurate,None
+"Lab techniques list (RNA extraction, QC, cDNA, RT-qPCR, gel, RNA-seq)",Google Site /laboratory-experience,/experience/#competencies with evidence links,Fully transferred,Accurate; self-reported,Add externally checkable artefact (AUD-008)
+Raw qPCR / gel images and Ct-value spreadsheet,Google Site /laboratory-experience,Not shown,Intentionally excluded (unpublished data),—,Keep excluded unless supervisor approves
+Laboratory and farm photographs,Google Site /laboratory-experience,"/experience/ gallery, project pages",Fully transferred,Ownership/consent unconfirmed,Confirm (AUD-009)
+imaGen bootcamp photographs,Google Site /imagen-…,/experience/ leadership gallery,Fully transferred,Consent unconfirmed,Confirm (AUD-009)
+Bengali newspaper clipping about bootcamp,Google Site /imagen-…,Not shown,Intentionally excluded,Third-party content,None
+Wildlife and landscape photography,Google Site /photography; Flickr,/photography/ gallery,Fully transferred,Photos of identifiable people/children excluded,Confirm authorship (D17)
+Biography / research motivation,Google Site /home,"/about/ (expanded, first person)",Fully transferred,Accurate; expanded with CV facts,None
+Research interests,PDF CV and DOCX CV (different lists),Primary / related / emerging tiers,Partially transferred,Animal breeding & quantitative genetics not represented,Decision on breeding/QG positioning (AUD-006)
+ResearchGate profile,Google Site link,"Header, contact, footer, sameAs",Inaccessible (HTTP 403 to automated check),Linked from candidate's own site,Manual check by Jahid
+Flickr profile,Google Site link,"Contact, footer, sameAs",Fully transferred,HTTP 200; page title matches name,Consider removing from sameAs
+LinkedIn (jahidhasan44 vs jahid-hasan44),CV vs Google Site,Not shown,Intentionally excluded (ownership unclear),—,Confirm correct URL (D10)
+Instagram @astro.phile44,Google Site (malformed link),Not shown,Intentionally excluded,—,None
+ORCID 0009-0007-6692-650X,Found in public index; not in any source,Not shown,Unverified,Ownership unknown,Confirm (AUD-004)
+Institutional email (PSTU student address),Google Site,Not shown,Intentionally excluded (likely deactivated),—,Provide SUT address if available
+"Phone, birth date, student ID, transcript verification codes, referees' contacts","CVs, transcript",Not shown,Intentionally excluded for privacy,—,Keep excluded
+Thesis supervisor name,Not stated,Not shown,Missing,—,Optional: name with permission (D16)

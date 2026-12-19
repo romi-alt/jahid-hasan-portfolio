@@ -1,26 +1,46 @@
 {
-  "name": "web",
+  "name": "jahid-hasan-academic-portfolio",
   "version": "0.1.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "prebuild": "npm run content:check && npm run citations && npm run headers",
     "build": "next build",
-    "start": "next start",
-    "lint": "eslint"
+    "start": "node scripts/serve/static-server.mjs out 3000",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "content:check": "tsx scripts/validate-content/run.ts",
+    "citations": "tsx scripts/generate-citations/run.ts",
+    "images": "node scripts/optimize-images/run.mjs",
+    "cv:pdf": "tsx scripts/generate-cv/run.ts",
+    "test:unit": "vitest run",
+    "test:e2e": "playwright test --trace off",
+    "test": "npm run test:unit && npm run test:e2e",
+    "check:privacy": "node scripts/privacy-check/run.mjs",
+    "og": "tsx scripts/generate-og/run.ts",
+    "headers": "node scripts/headers/run.mjs"
   },
   "dependencies": {
+    "lucide-react": "^1.94.0",
     "next": "16.5.3",
     "react": "19.3.1",
-    "react-dom": "19.3.1"
+    "react-dom": "19.3.1",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.63.0",
     "@tailwindcss/turbopack": "4.3.3",
-    "@types/node": "^20",
+    "@types/node": "^22.20.8",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^10",
     "eslint-config-next": "16.5.3",
+    "pdf-lib": "^1.17.1",
+    "sharp": "^0.35.6",
     "tailwindcss": "4.3.3",
-    "typescript": "^5"
+    "tsx": "^4.23.16",
+    "typescript": "^5",
+    "vitest": "^5.1.2"
   }
 }

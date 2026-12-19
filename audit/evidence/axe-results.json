@@ -1,0 +1,565 @@
+[
+ {
+  "route": "/",
+  "viewport": "1440",
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "nodes": 1,
+    "help": "All page content should be contained by landmarks",
+    "targets": [
+     ".bg-navy"
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "nodes": 68
+   }
+  ],
+  "passes": 44
+ },
+ {
+  "route": "/research/",
+  "viewport": "1440",
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "nodes": 1,
+    "help": "All page content should be contained by landmarks",
+    "targets": [
+     ".bg-navy"
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "nodes": 44
+   }
+  ],
+  "passes": 43
+ },
+ {
+  "route": "/research/poultry-liver-transcriptome-heat-stress/",
+  "viewport": "1440",
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "nodes": 1,
+    "help": "All page content should be contained by landmarks",
+    "targets": [
+     ".bg-navy"
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "nodes": 38
+   }
+  ],
+  "passes": 45
+ },
+ {
+  "route": "/research/climbing-perch-gonad-transcriptomics/",
+  "viewport": "1440",
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "nodes": 1,
+    "help": "All page content should be contained by landmarks",
+    "targets": [
+     ".bg-navy"
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "nodes": 38
+   }
+  ],
+  "passes": 40
+ },
+ {
+  "route": "/research/goat-reproductive-biotechnology/",
+  "viewport": "1440",
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "nodes": 1,
+    "help": "All page content should be contained by landmarks",
+    "targets": [
+     ".bg-navy"
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "nodes": 39
+   }
+  ],
+  "passes": 45
+ },
+ {
+  "route": "/research/covid-19-black-bengal-goat-farmers/",
+  "viewport": "1440",
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "nodes": 1,
+    "help": "All page content should be contained by landmarks",
+    "targets": [
+     ".bg-navy"
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "nodes": 36
+   }
+  ],
+  "passes": 42
+ },
+ {
+  "route": "/research/whey-drinks-dairy-by-products/",
+  "viewport": "1440",
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "nodes": 1,
+    "help": "All page content should be contained by landmarks",
+    "targets": [
+     ".bg-navy"
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "nodes": 35
+   }
+  ],
+  "passes": 43
+ },
+ {
+  "route": "/publications/",
+  "viewport": "1440",
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "nodes": 1,
+    "help": "All page content should be contained by landmarks",
+    "targets": [
+     ".bg-navy"
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "nodes": 30
+   }
+  ],
+  "passes": 40
+ },
+ {
+  "route": "/experience/",
+  "viewport": "1440",
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "nodes": 1,
+    "help": "All page content should be contained by landmarks",
+    "targets": [
+     ".bg-navy"
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "nodes": 35
+   }
+  ],
+  "passes": 44
+ },
+ {
+  "route": "/education/",
+  "viewport": "1440",
+  "violations": [
+   {
+    "id": "landmark-unique",
+    "impact": "moderate",
+    "nodes": 1,
+    "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+    "targets": [
+     "#coursework"
+    ]
+   },
+   {
+    "id": "region",
+    "impact": "moderate",
+    "nodes": 1,
+    "help": "All page content should be contained by landmarks",
+    "targets": [
+     ".bg-navy"
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "nodes": 30
+   }
+  ],
+  "passes": 42
+ },
+ {
+  "route": "/recognition/",
+  "viewport": "1440",
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "nodes": 1,
+    "help": "All page content should be contained by landmarks",
+    "targets": [
+     ".bg-navy"
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "nodes": 30
+   }
+  ],
+  "passes": 42
+ },
+ {
+  "route": "/photography/",
+  "viewport": "1440",
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "nodes": 1,
+    "help": "All page content should be contained by landmarks",
+    "targets": [
+     ".bg-navy"
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "nodes": 35
+   }
+  ],
+  "passes": 42
+ },
+ {
+  "route": "/about/",
+  "viewport": "1440",
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "nodes": 1,
+    "help": "All page content should be contained by landmarks",
+    "targets": [
+     ".bg-navy"
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "nodes": 33
+   }
+  ],
+  "passes": 42
+ },
+ {
+  "route": "/cv/",
+  "viewport": "1440",
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "nodes": 1,
+    "help": "All page content should be contained by landmarks",
+    "targets": [
+     ".bg-navy"
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "nodes": 24
+   }
+  ],
+  "passes": 40
+ },
+ {
+  "route": "/contact/",
+  "viewport": "1440",
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "nodes": 1,
+    "help": "All page content should be contained by landmarks",
+    "targets": [
+     ".bg-navy"
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "nodes": 31
+   }
+  ],
+  "passes": 39
+ },
+ {
+  "route": "/no-such-page/",
+  "viewport": "1440",
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "nodes": 1,
+    "help": "All page content should be contained by landmarks",
+    "targets": [
+     ".bg-navy"
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "nodes": 24
+   }
+  ],
+  "passes": 37
+ },
+ {
+  "route": "/",
+  "viewport": "390",
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "nodes": 65
+   }
+  ],
+  "passes": 44
+ },
+ {
+  "route": "/research/",
+  "viewport": "390",
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "nodes": 42
+   }
+  ],
+  "passes": 44
+ },
+ {
+  "route": "/research/poultry-liver-transcriptome-heat-stress/",
+  "viewport": "390",
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "nodes": 36
+   }
+  ],
+  "passes": 45
+ },
+ {
+  "route": "/research/climbing-perch-gonad-transcriptomics/",
+  "viewport": "390",
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "nodes": 36
+   }
+  ],
+  "passes": 42
+ },
+ {
+  "route": "/research/goat-reproductive-biotechnology/",
+  "viewport": "390",
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "nodes": 37
+   }
+  ],
+  "passes": 45
+ },
+ {
+  "route": "/research/covid-19-black-bengal-goat-farmers/",
+  "viewport": "390",
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "nodes": 34
+   }
+  ],
+  "passes": 42
+ },
+ {
+  "route": "/research/whey-drinks-dairy-by-products/",
+  "viewport": "390",
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "nodes": 33
+   }
+  ],
+  "passes": 44
+ },
+ {
+  "route": "/publications/",
+  "viewport": "390",
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "nodes": 28
+   }
+  ],
+  "passes": 40
+ },
+ {
+  "route": "/experience/",
+  "viewport": "390",
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "nodes": 33
+   }
+  ],
+  "passes": 44
+ },
+ {
+  "route": "/education/",
+  "viewport": "390",
+  "violations": [
+   {
+    "id": "landmark-unique",
+    "impact": "moderate",
+    "nodes": 1,
+    "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+    "targets": [
+     "#coursework"
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "nodes": 42
+   }
+  ],
+  "passes": 45
+ },
+ {
+  "route": "/recognition/",
+  "viewport": "390",
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "nodes": 28
+   }
+  ],
+  "passes": 42
+ },
+ {
+  "route": "/photography/",
+  "viewport": "390",
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "nodes": 33
+   }
+  ],
+  "passes": 42
+ },
+ {
+  "route": "/about/",
+  "viewport": "390",
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "nodes": 31
+   }
+  ],
+  "passes": 43
+ },
+ {
+  "route": "/cv/",
+  "viewport": "390",
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "nodes": 24
+   }
+  ],
+  "passes": 42
+ },
+ {
+  "route": "/contact/",
+  "viewport": "390",
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "nodes": 29
+   }
+  ],
+  "passes": 39
+ },
+ {
+  "route": "/no-such-page/",
+  "viewport": "390",
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "nodes": 24
+   }
+  ],
+  "passes": 39
+ }
+]

@@ -1,0 +1,1054 @@
+{
+  "portrait-field": {
+    "id": "portrait-field",
+    "category": "profile",
+    "width": 1280,
+    "height": 1159,
+    "alt": "Jahid Hasan standing in a green rice field, holding a young lamb",
+    "caption": "Portrait from the original portfolio home page.",
+    "group": null,
+    "srcSet": [
+      {
+        "w": 480,
+        "src": "/images/profile/portrait-field-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/images/profile/portrait-field-960.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/images/profile/portrait-field-1280.webp"
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAQAgCdASoQAA4AA4BaJbACdDBOwZAm3PTgAP68nmvApJTst5ij3D2IT4cLdGx7AJeyHVBvG2LLb1WkfF+DYoyO/NvFCJdm4Zh23HYKrCMUpx+86OgFR0azZoBAtH0j6cikTDtF4AA="
+  },
+  "lab-bench-pipetting": {
+    "id": "lab-bench-pipetting",
+    "category": "laboratory",
+    "width": 1280,
+    "height": 960,
+    "alt": "Researcher in a white lab coat working at a laboratory bench with glassware and a microscope",
+    "caption": "Bench work in a teaching and research laboratory.",
+    "group": null,
+    "srcSet": [
+      {
+        "w": 480,
+        "src": "/images/laboratory/lab-bench-pipetting-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/images/laboratory/lab-bench-pipetting-960.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/images/laboratory/lab-bench-pipetting-1280.webp"
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAwAgCdASoQAAwAA4BaJZQC7AEX9M/QqNSOAAD2rr7/NDIaunS7gsLFQsM7mJlJKtihTSqlyvEvouW7JijF/A87gU6GEYRSzSwub3H521BEvN3UWE65vlmbTTstzY8AAAA="
+  },
+  "lab-microscopy-1": {
+    "id": "lab-microscopy-1",
+    "category": "laboratory",
+    "width": 1249,
+    "height": 1711,
+    "alt": "Researcher in a lab coat adjusting a compound microscope",
+    "caption": "Microscopy during laboratory practicals.",
+    "group": null,
+    "srcSet": [
+      {
+        "w": 480,
+        "src": "/images/laboratory/lab-microscopy-1-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/images/laboratory/lab-microscopy-1-960.webp"
+      },
+      {
+        "w": 1249,
+        "src": "/images/laboratory/lab-microscopy-1-1249.webp"
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAABwBACdASoQABYAPu1iqU2ppaOiMAgBMB2JZQC7AYuu7ej+/G9AO28Y/sB9gAD+666oUC2eSaI7Jt6tN5gRxtgK0cI5+0fWrrJl+kX1PXcJxOmTjwzpu3ZG6mA+78BEdVhHfBPCYjx0r75nknUVDgY21oZtP5Pd+6cQgtkpSC5+J0UcOzNdBw2/g42SmKr3/V8E3/7HYdMLvJJP2hGQhZunIufHm/QdMAA="
+  },
+  "lab-microscopy-2": {
+    "id": "lab-microscopy-2",
+    "category": "laboratory",
+    "width": 1249,
+    "height": 1711,
+    "alt": "Researcher in a lab coat seated at a microscope beside a laboratory window",
+    "caption": "Microscopic examination of prepared samples.",
+    "group": null,
+    "srcSet": [
+      {
+        "w": 480,
+        "src": "/images/laboratory/lab-microscopy-2-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/images/laboratory/lab-microscopy-2-960.webp"
+      },
+      {
+        "w": 1249,
+        "src": "/images/laboratory/lab-microscopy-2-1249.webp"
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAACwBACdASoQABYAPu1iqU2ppaOiMAgBMB2JZQDImywTnYoTGAGIZB1TY+DAl1eQAP7Q9i+tT32XbYIcWBvG3XWjbK/AYOTw43o9X+3Jove2CXf8XmW75w/gORrpwqjBxyTlp8xAKdDclMtljnh6J1zkYJu+/FbRSnV+a6Of4s8JnsgDmB4tcVezia/P7z3DdAAAAA=="
+  },
+  "lab-molecular-bench": {
+    "id": "lab-molecular-bench",
+    "category": "laboratory",
+    "width": 1280,
+    "height": 963,
+    "alt": "Laboratory worker wearing a gown, hair cover and face mask preparing samples beside tube racks",
+    "caption": "Sample handling in a molecular biology laboratory.",
+    "group": null,
+    "srcSet": [
+      {
+        "w": 480,
+        "src": "/images/laboratory/lab-molecular-bench-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/images/laboratory/lab-molecular-bench-960.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/images/laboratory/lab-molecular-bench-1280.webp"
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAACwAQCdASoQAAwAA4BaJQAAUbrXdfsAAP61/QE8KKQLCWrIi5W3LJVrkGKncdCdjfPU08tLWMCYg0FQcrbVs70lexgqlvTfWYIrSX9Lso0g/0QAHHAGytq+ChgAAA=="
+  },
+  "repro-ovary-processing": {
+    "id": "repro-ovary-processing",
+    "category": "research",
+    "width": 1280,
+    "height": 831,
+    "alt": "Two researchers wearing gloves dissecting reproductive tissue at a laboratory sink",
+    "caption": "Trimming goat ovaries from the reproductive tract before follicle aspiration.",
+    "group": null,
+    "srcSet": [
+      {
+        "w": 480,
+        "src": "/images/research/repro-ovary-processing-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/images/research/repro-ovary-processing-960.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/images/research/repro-ovary-processing-1280.webp"
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAACwAQCdASoQAAoAA4BaJYwAAi+m/BjAAP7PgYSjor+Vp3LE8y/f4f1XJq+VZxXJ9OFor368QkfAaAfj7IADCG0v9zVyqOrKiGrDvJU3h+/oqTTZWkk2UAcHNSc0AA=="
+  },
+  "repro-group-session": {
+    "id": "repro-group-session",
+    "category": "research",
+    "width": 1280,
+    "height": 831,
+    "alt": "A group of students and researchers processing tissue samples around a laboratory table",
+    "caption": "Group laboratory session in the Reproductive Biotechnology Laboratory.",
+    "group": null,
+    "srcSet": [
+      {
+        "w": 480,
+        "src": "/images/research/repro-group-session-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/images/research/repro-group-session-960.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/images/research/repro-group-session-1280.webp"
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAAAQAgCdASoQAAoAA4BaJZQCdAEU8+P9QnWAAP7zrxnNtPpVm1gKy54QDV1v7oPHua5uvD5PYkD/rejCo5ifdG+Dlvjy2XH9xNDeau58EAAy+XRpHuyJ5h8ChTtQbkcs6W9SbgAA"
+  },
+  "repro-goat-ovaries": {
+    "id": "repro-goat-ovaries",
+    "category": "research",
+    "width": 1249,
+    "height": 1711,
+    "alt": "Collected goat ovaries arranged in a glass petri dish",
+    "caption": "Goat ovaries collected from an abattoir for follicle assessment.",
+    "group": null,
+    "srcSet": [
+      {
+        "w": 480,
+        "src": "/images/research/repro-goat-ovaries-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/images/research/repro-goat-ovaries-960.webp"
+      },
+      {
+        "w": 1249,
+        "src": "/images/research/repro-goat-ovaries-1249.webp"
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAADwAwCdASoQABYAPu1iqU2ppaOiMAgBMB2JZQAAMkb4cHnLaeirKBAAAPx/2yVLF4B0ZKErZsGCRHV4F+NiiFUbOO9G3kfdXujZiXdmxi7LbYuJeHw+qHbGMd9NEzqX9pt5BUAA"
+  },
+  "repro-microscope-field": {
+    "id": "repro-microscope-field",
+    "category": "research",
+    "width": 1245,
+    "height": 1706,
+    "alt": "Circular microscope field of view photographed through an eyepiece",
+    "caption": "View through the microscope eyepiece during sample evaluation.",
+    "group": null,
+    "srcSet": [
+      {
+        "w": 480,
+        "src": "/images/research/repro-microscope-field-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/images/research/repro-microscope-field-960.webp"
+      },
+      {
+        "w": 1245,
+        "src": "/images/research/repro-microscope-field-1245.webp"
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAAAwBACdASoQABYAPu1iqU2ppaOiMAgBMB2JQBdgBH2RHtK8BWeoV14phoAA/qqmCa3FlPoELe3b8MjsrDoUtGXnf/GYMVilGVjInpK2L5882cpmYRLuHmAJWs0g+Iu6SGvo48jhS5oNTdqLKTmBKH6X2OX+ysHXzXs5SYW2zwWC4nLDS1AAAA=="
+  },
+  "animal-goat-handling": {
+    "id": "animal-goat-handling",
+    "category": "research",
+    "width": 1280,
+    "height": 831,
+    "alt": "Researcher crouching beside a sheep in a raised pen while preparing a syringe",
+    "caption": "Small-ruminant health management at the farm laboratory.",
+    "group": null,
+    "srcSet": [
+      {
+        "w": 480,
+        "src": "/images/research/animal-goat-handling-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/images/research/animal-goat-handling-960.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/images/research/animal-goat-handling-1280.webp"
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAADwAQCdASoQAAoAA4BaJaACdAD/ElfPgQAA/uehfLaDRYsZtbUwpmUI/4xZ6YRK8VOe6YEQSJ3EVDZDjyzc2wuUUOG22x0CseEuerB9ALZCawaAvCF1EW5L5bvAVr8g3rWEgAAA"
+  },
+  "animal-sheep-pen": {
+    "id": "animal-sheep-pen",
+    "category": "research",
+    "width": 1280,
+    "height": 830,
+    "alt": "Sheep standing in a slatted-floor pen at a university farm",
+    "caption": "Sheep and goats housed at the university breeding farm.",
+    "group": null,
+    "srcSet": [
+      {
+        "w": 480,
+        "src": "/images/research/animal-sheep-pen-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/images/research/animal-sheep-pen-960.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/images/research/animal-sheep-pen-1280.webp"
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAACwAQCdASoQAAoAA4BaJZACdADyNGWAAMyjzTaLtIgFSoC48HV03H2ZJ3gYk8WewLoag20hT3eteKe7suRVkn+BCDB8X5omyXSX0EVs+vis+wt/+TgZ1OQXwAA="
+  },
+  "whey-drinks": {
+    "id": "whey-drinks",
+    "category": "research",
+    "width": 2048,
+    "height": 1365,
+    "alt": "Two bottles of flavoured whey drink displayed with apples, an orange and flowers",
+    "caption": "Prototype flavoured whey drinks from the dairy by-product project.",
+    "group": null,
+    "srcSet": [
+      {
+        "w": 480,
+        "src": "/images/research/whey-drinks-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/images/research/whey-drinks-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/images/research/whey-drinks-1600.webp"
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAABQAgCdASoQAAsAA4BaJbACdAYtLdz+LMFpDAAA/Ge2xz9r+ofR7H9kBZOumnbCA0okl9y+5zQS13wYHokV7UE8d5rB4luUMJjZKpZX3rPPN5qqsgVtVpr1uqaM424AAAA="
+  },
+  "youth-challenge-group": {
+    "id": "youth-challenge-group",
+    "category": "leadership",
+    "width": 1200,
+    "height": 1200,
+    "alt": "Participants and mentors of the Youth Challenge 2023 bootcamp standing in front of a stage backdrop",
+    "caption": "imaGen Ventures Youth Challenge 2023 bootcamp, Dhaka.",
+    "group": null,
+    "srcSet": [
+      {
+        "w": 480,
+        "src": "/images/leadership/youth-challenge-group-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/images/leadership/youth-challenge-group-960.webp"
+      },
+      {
+        "w": 1200,
+        "src": "/images/leadership/youth-challenge-group-1200.webp"
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADwAQCdASoQABAAA4BaJagCdAEPBJz8MAAA/r+sWsrnN3hxe7qgsbIaoCzq/y74cpfiG9jEQRmhbxThix2avgJ22TiTd077oGXzgQ6mHtYmm2qHOkMrT+AA"
+  },
+  "youth-challenge-workshop": {
+    "id": "youth-challenge-workshop",
+    "category": "leadership",
+    "width": 958,
+    "height": 958,
+    "alt": "Young participants seated around a table with a laptop and a hand-drawn prototype poster",
+    "caption": "Teams developing prototypes during the bootcamp.",
+    "group": null,
+    "srcSet": [
+      {
+        "w": 480,
+        "src": "/images/leadership/youth-challenge-workshop-480.webp"
+      },
+      {
+        "w": 958,
+        "src": "/images/leadership/youth-challenge-workshop-958.webp"
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAAAQAgCdASoQABAAA4BaJbACdAYtzCr6ueQAAP64CBKa5tZqUqssENP7R/kVrU4mG0j4uwokJFVQ3UY6XDAIBOmMp70eGRfMA3t67dUBEPc48SBg4pf6nZ+rtjYc1f/HgkUNTdlyY2v6bGxZDPnJzqj+ufA/u/L7CM09OFQ9VPfheCIr5Tz4kHAAAAA="
+  },
+  "youth-challenge-mentors": {
+    "id": "youth-challenge-mentors",
+    "category": "leadership",
+    "width": 1280,
+    "height": 1280,
+    "alt": "Four people standing in front of an event backdrop with UNICEF, Generation Unlimited and imaGen Ventures logos",
+    "caption": "Mentors at the Youth Challenge 2023 bootcamp.",
+    "group": null,
+    "srcSet": [
+      {
+        "w": 480,
+        "src": "/images/leadership/youth-challenge-mentors-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/images/leadership/youth-challenge-mentors-960.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/images/leadership/youth-challenge-mentors-1280.webp"
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAABQAgCdASoQABAAA4BaJZgCdAEfbbQa0+YD4wAA/vB5syfN3Yq4CzsSEVLJlBVU3qF7VVKA2Hc/8blrCZSAhoFZjWMfXIgSpypIt44rUBYq1APaassEHdNcmtscdKZkU2amBT0AAAA="
+  },
+  "youth-challenge-pair": {
+    "id": "youth-challenge-pair",
+    "category": "leadership",
+    "width": 1201,
+    "height": 1201,
+    "alt": "Two young men in formal shirts standing in front of an event backdrop",
+    "caption": "At the imaGen Ventures Youth Challenge event.",
+    "group": null,
+    "srcSet": [
+      {
+        "w": 480,
+        "src": "/images/leadership/youth-challenge-pair-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/images/leadership/youth-challenge-pair-960.webp"
+      },
+      {
+        "w": 1201,
+        "src": "/images/leadership/youth-challenge-pair-1201.webp"
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADQAQCdASoQABAAA4BaJQBOgCDpbVhMAAD+tekp8JqYYTdxp+nok7bcGD+Zyd3CeMo5NRH/76WAgejZ998ftDTWp7HqdmcRfRPDZPdA0ieJzsfBwAA="
+  },
+  "cert-edinburgh": {
+    "id": "cert-edinburgh",
+    "category": "achievements",
+    "width": 1280,
+    "height": 989,
+    "alt": "Coursera course certificate for Chicken Behaviour and Welfare, authorised by The University of Edinburgh, issued to Jahid Hasan on 22 June 2020",
+    "caption": "Chicken Behaviour and Welfare — Coursera, The University of Edinburgh (2020).",
+    "group": null,
+    "srcSet": [
+      {
+        "w": 480,
+        "src": "/images/achievements/cert-edinburgh-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/images/achievements/cert-edinburgh-960.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/images/achievements/cert-edinburgh-1280.webp"
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADwAQCdASoQAAwAA4BaJaQAAtz3cDKiUAAA/vTn/kbqQJ7LNpKWfJwzonoIVbT0wc+DjAAA"
+  },
+  "cert-pennstate": {
+    "id": "cert-pennstate",
+    "category": "achievements",
+    "width": 1280,
+    "height": 989,
+    "alt": "Coursera course certificate for Dairy Production and Management, authorised by The Pennsylvania State University, issued to Jahid Hasan on 17 June 2020",
+    "caption": "Dairy Production and Management — Coursera, Penn State (2020).",
+    "group": null,
+    "srcSet": [
+      {
+        "w": 480,
+        "src": "/images/achievements/cert-pennstate-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/images/achievements/cert-pennstate-960.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/images/achievements/cert-pennstate-1280.webp"
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAABwAQCdASoQAAwAA4BaJaVTAAGIAAD+8yEQqkwZhFpXTeyWOYt4u8YzVYRALx9UoAA="
+  },
+  "cert-ucdavis": {
+    "id": "cert-ucdavis",
+    "category": "achievements",
+    "width": 1280,
+    "height": 989,
+    "alt": "Coursera course certificate for Equine Welfare and Management, authorised by the University of California, Davis, issued to Jahid Hasan on 30 June 2020",
+    "caption": "Equine Welfare and Management — Coursera, UC Davis (2020).",
+    "group": null,
+    "srcSet": [
+      {
+        "w": 480,
+        "src": "/images/achievements/cert-ucdavis-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/images/achievements/cert-ucdavis-960.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/images/achievements/cert-ucdavis-1280.webp"
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAADQAQCdASoQAAwAA4BaJZQAAujfWwhoAAD+9hlFjim+6YqZ97OwGKC4ohDfM10SbScd951FwAA="
+  },
+  "cert-genu": {
+    "id": "cert-genu",
+    "category": "achievements",
+    "width": 1280,
+    "height": 954,
+    "alt": "Generation Unlimited certificate of participation awarded to Jahid Hasan for the GenU Bangladesh imaGen Ventures Youth Challenge on Climate Change Impact 2022",
+    "caption": "Certificate of participation — imaGen Ventures Youth Challenge 2022.",
+    "group": null,
+    "srcSet": [
+      {
+        "w": 480,
+        "src": "/images/achievements/cert-genu-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/images/achievements/cert-genu-960.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/images/achievements/cert-genu-1280.webp"
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAACwAQCdASoQAAwAA4BaJZgCw7B1aPNAAP4/++kHrM57Lip9y60nVOr+02g8hJQN+KRiQ5BKjWibFEq1TEFH+/uerzCAfAAA"
+  },
+  "cert-natore": {
+    "id": "cert-natore",
+    "category": "achievements",
+    "width": 1280,
+    "height": 995,
+    "alt": "Certificate of participation in the Natore Photography and Art Exhibition 2019, organised by Chilekotha Film Production",
+    "caption": "Natore Photography & Art Exhibition 2019 — participation.",
+    "group": null,
+    "srcSet": [
+      {
+        "w": 480,
+        "src": "/images/achievements/cert-natore-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/images/achievements/cert-natore-960.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/images/achievements/cert-natore-1280.webp"
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAAAQAgCdASoQAAwAA4BaJYgC7AEN+vesEueAAP72GVNbab849ms/gAIdmAARrYrr8UKE5QlSexJzw9bBkihys0t06d1ROAAA"
+  },
+  "cert-sunsgraphian": {
+    "id": "cert-sunsgraphian",
+    "category": "achievements",
+    "width": 1091,
+    "height": 821,
+    "alt": "Certificate stating that Jahid Hasan was nominated as a photographer of the SunsGraphian Photography Carnival 2019",
+    "caption": "SunsGraphian Photography Carnival 2019 — nominated photographer.",
+    "group": null,
+    "srcSet": [
+      {
+        "w": 480,
+        "src": "/images/achievements/cert-sunsgraphian-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/images/achievements/cert-sunsgraphian-960.webp"
+      },
+      {
+        "w": 1091,
+        "src": "/images/achievements/cert-sunsgraphian-1091.webp"
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAAAQAgCdASoQAAwAA4BaJZQC7AD0j8McANwAAP71SQjzMAM0dc1f7DqFdOvnH43AhdtHpnY2OUHgn7Xv+AA="
+  },
+  "ph-butterfly": {
+    "id": "ph-butterfly",
+    "category": "photography",
+    "width": 2048,
+    "height": 1365,
+    "alt": "A pale butterfly resting on a blade of grass",
+    "caption": "A pale butterfly resting on a blade of grass",
+    "group": "Small life",
+    "srcSet": [
+      {
+        "w": 480,
+        "src": "/images/photography/ph-butterfly-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/images/photography/ph-butterfly-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/images/photography/ph-butterfly-1600.webp"
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAACwAQCdASoQAAsAA4BaJbACdAB8r8M4AP6e9ZT3TnRj3/I4Lt6LKmXCMUA1zW5cYBmsaJJ9CKZi8qu6+6ShgAAA"
+  },
+  "ph-beetle-flower": {
+    "id": "ph-beetle-flower",
+    "category": "photography",
+    "width": 2048,
+    "height": 1365,
+    "alt": "A dark beetle on a red flower against green foliage",
+    "caption": "A dark beetle on a red flower against green foliage",
+    "group": "Small life",
+    "srcSet": [
+      {
+        "w": 480,
+        "src": "/images/photography/ph-beetle-flower-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/images/photography/ph-beetle-flower-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/images/photography/ph-beetle-flower-1600.webp"
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAADwAQCdASoQAAsAA4BaJbACdACZFlTXU4AA/NeOsTiPw6buTJCceSBCKD1g9lKnc2kp4+JwYZsNjDRtMAvO72ph/qJIbGt9nxMwn+CL/5Jm7P6IHTS97VOJiGbjUJAAAAA="
+  },
+  "ph-bugs-leaf": {
+    "id": "ph-bugs-leaf",
+    "category": "photography",
+    "width": 2048,
+    "height": 1365,
+    "alt": "Several shield bugs gathered on a green leaf",
+    "caption": "Several shield bugs gathered on a green leaf",
+    "group": "Small life",
+    "srcSet": [
+      {
+        "w": 480,
+        "src": "/images/photography/ph-bugs-leaf-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/images/photography/ph-bugs-leaf-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/images/photography/ph-bugs-leaf-1600.webp"
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAABQAgCdASoQAAsAA4BaJbACdBJfwxc+gtGEEAAA/LTb2Q/eDZf4GHovRpqtkB8u/wrCgQRqzzWWdcwbVpU/EanHNdOZ6VodBbDLfp4sDGrSQOBH90q7jeEHxqYD0lBzW1yvPFgA"
+  },
+  "ph-spider-web": {
+    "id": "ph-spider-web",
+    "category": "photography",
+    "width": 2048,
+    "height": 1365,
+    "alt": "A banded orb-weaving spider at the centre of its web",
+    "caption": "A banded orb-weaving spider at the centre of its web",
+    "group": "Small life",
+    "srcSet": [
+      {
+        "w": 480,
+        "src": "/images/photography/ph-spider-web-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/images/photography/ph-spider-web-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/images/photography/ph-spider-web-1600.webp"
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAACwAQCdASoQAAsAA4BaJQAAS4rKBWgAAP72lTvHynlC5K8qOGS7iXqC9cm3cP3mG+XXodFvVXvqgAAA"
+  },
+  "ph-web-dew": {
+    "id": "ph-web-dew",
+    "category": "photography",
+    "width": 2048,
+    "height": 1365,
+    "alt": "A small spider in a large web among green leaves",
+    "caption": "A small spider in a large web among green leaves",
+    "group": "Small life",
+    "srcSet": [
+      {
+        "w": 480,
+        "src": "/images/photography/ph-web-dew-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/images/photography/ph-web-dew-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/images/photography/ph-web-dew-1600.webp"
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADQAQCdASoQAAsAA4BaJagCdACn2ArzgAD+5fTsVxSZYvy+9IdotYsTz3zYzfyLu7hY9t3pj54Qz9YAtUHWlrLL9MjCs61i4ZDbAAAA"
+  },
+  "ph-mushroom": {
+    "id": "ph-mushroom",
+    "category": "photography",
+    "width": 2048,
+    "height": 1365,
+    "alt": "A single slender mushroom growing among grass",
+    "caption": "A single slender mushroom growing among grass",
+    "group": "Small life",
+    "srcSet": [
+      {
+        "w": 480,
+        "src": "/images/photography/ph-mushroom-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/images/photography/ph-mushroom-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/images/photography/ph-mushroom-1600.webp"
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAQCdASoQAAsAA4BaJbACdAENA+ryoAD+6fuU5OE6pK7mSd070z6Nsr/7CiwuKV7EDsCtzbR4Cle0AWQeYnQw+vELHLyAIevXlW1IiNCOS0AA"
+  },
+  "ph-lizard-grass": {
+    "id": "ph-lizard-grass",
+    "category": "photography",
+    "width": 2048,
+    "height": 1365,
+    "alt": "A large lizard resting in tall grass",
+    "caption": "A large lizard resting in tall grass",
+    "group": "Wildlife",
+    "srcSet": [
+      {
+        "w": 480,
+        "src": "/images/photography/ph-lizard-grass-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/images/photography/ph-lizard-grass-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/images/photography/ph-lizard-grass-1600.webp"
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAABwAQCdASoQAAsAA4BaJbAAAOqsAADhVPFMdqvI1ybEANJZL/78TlHTgL6PL7nKqbZJ7N661IXwfN4maj/+ItaQvFJN6PAA"
+  },
+  "ph-skink": {
+    "id": "ph-skink",
+    "category": "photography",
+    "width": 2048,
+    "height": 1365,
+    "alt": "A small lizard on a tangle of dry stems and green shoots",
+    "caption": "A small lizard on a tangle of dry stems and green shoots",
+    "group": "Wildlife",
+    "srcSet": [
+      {
+        "w": 480,
+        "src": "/images/photography/ph-skink-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/images/photography/ph-skink-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/images/photography/ph-skink-1600.webp"
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAQAgCdASoQAAsAA4BaJbACdAEVLfkc51ZAAP3jiOm8g3sHdNf5UlAOpSM7gxZ7+DVgzoxaJBLYeKKJNj7ElYImzwTkqq/qQAA="
+  },
+  "ph-wading-bird": {
+    "id": "ph-wading-bird",
+    "category": "photography",
+    "width": 2048,
+    "height": 1365,
+    "alt": "A long-billed bird foraging in wet vegetation",
+    "caption": "A long-billed bird foraging in wet vegetation",
+    "group": "Wildlife",
+    "srcSet": [
+      {
+        "w": 480,
+        "src": "/images/photography/ph-wading-bird-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/images/photography/ph-wading-bird-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/images/photography/ph-wading-bird-1600.webp"
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAwAgCdASoQAAsAA4BaJbAC7AEfVJy66oxwAAD+gcxBu+jQm1+Je5iw3mimHRaNuYCPdfroI8FvHBuW90rw/xTvFxWo0/ZA08mM9etSi6go2LBqTAAAAA=="
+  },
+  "ph-bird-flight": {
+    "id": "ph-bird-flight",
+    "category": "photography",
+    "width": 2048,
+    "height": 1365,
+    "alt": "A bird taking flight low over a green rice field",
+    "caption": "A bird taking flight low over a green rice field",
+    "group": "Wildlife",
+    "srcSet": [
+      {
+        "w": 480,
+        "src": "/images/photography/ph-bird-flight-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/images/photography/ph-bird-flight-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/images/photography/ph-bird-flight-1600.webp"
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAAAQAgCdASoQAAsAA4BaJbAC7AEO9GdrplAAAP73vGJikMxEkf7DcUPxrl7bJCjfLjeX8kRFX2Ipj+2i2me+wMxgFzjAkAAA"
+  },
+  "ph-tree-birds": {
+    "id": "ph-tree-birds",
+    "category": "photography",
+    "width": 2048,
+    "height": 1365,
+    "alt": "Small birds perched on bare branches against a blue sky",
+    "caption": "Small birds perched on bare branches against a blue sky",
+    "group": "Wildlife",
+    "srcSet": [
+      {
+        "w": 480,
+        "src": "/images/photography/ph-tree-birds-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/images/photography/ph-tree-birds-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/images/photography/ph-tree-birds-1600.webp"
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoQAAsAA4BaJaACdAEGzhfVHAAA+V12RSAW9x5qirk1jQjuNgjJmSH3giSS1O55JJCDsXWb2GRz+FLVy1A8bWzj+L9eqWWTgAA="
+  },
+  "ph-aircraft-bird": {
+    "id": "ph-aircraft-bird",
+    "category": "photography",
+    "width": 2048,
+    "height": 1365,
+    "alt": "A bird and a turboprop aircraft crossing an overcast sky",
+    "caption": "A bird and a turboprop aircraft crossing an overcast sky",
+    "group": "Wildlife",
+    "srcSet": [
+      {
+        "w": 480,
+        "src": "/images/photography/ph-aircraft-bird-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/images/photography/ph-aircraft-bird-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/images/photography/ph-aircraft-bird-1600.webp"
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADQAQCdASoQAAsAA4BaJQBOgCHwiZspYAD+52WoGEj00L1bmbaFwRyKkOSQ6VNzXNWLVo9NzQFEWxgA"
+  },
+  "ph-rainbow": {
+    "id": "ph-rainbow",
+    "category": "photography",
+    "width": 2048,
+    "height": 1365,
+    "alt": "A rainbow over a line of trees under a stormy sky",
+    "caption": "A rainbow over a line of trees under a stormy sky",
+    "group": "Landscape and sky",
+    "srcSet": [
+      {
+        "w": 480,
+        "src": "/images/photography/ph-rainbow-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/images/photography/ph-rainbow-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/images/photography/ph-rainbow-1600.webp"
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAAAQAgCdASoQAAsAA4BaJaACdACp9wo82vAAAP5MvokIK6v5XDK1qROkZ3VU7k++wzQEAcAMsytAnL3+uYRFEi+w/Z5LLkVQnxKAAAAA"
+  },
+  "ph-lightning": {
+    "id": "ph-lightning",
+    "category": "photography",
+    "width": 2048,
+    "height": 1477,
+    "alt": "A lightning strike behind palm trees in a violet night sky",
+    "caption": "A lightning strike behind palm trees in a violet night sky",
+    "group": "Landscape and sky",
+    "srcSet": [
+      {
+        "w": 480,
+        "src": "/images/photography/ph-lightning-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/images/photography/ph-lightning-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/images/photography/ph-lightning-1600.webp"
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADwAQCdASoQAAwAA4BaJagCdAD2PWAfswAA/vQ5hsZtA9RMYjx96PB+IQqRTOUaLL94zZ10eS3Rmwrwxj9gEiC+OJZ41d1+eTiTI1EvOsaS4dGIj8Y835raAAA="
+  },
+  "ph-milky-way": {
+    "id": "ph-milky-way",
+    "category": "photography",
+    "width": 2048,
+    "height": 1365,
+    "alt": "The Milky Way above silhouetted grasses",
+    "caption": "The Milky Way above silhouetted grasses",
+    "group": "Landscape and sky",
+    "srcSet": [
+      {
+        "w": 480,
+        "src": "/images/photography/ph-milky-way-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/images/photography/ph-milky-way-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/images/photography/ph-milky-way-1600.webp"
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAACwAQCdASoQAAsAA4BaJQAAXOlCEEKgAP7ymq3J0pSe96/yAP3XYFcUKAA="
+  },
+  "ph-forest-road": {
+    "id": "ph-forest-road",
+    "category": "photography",
+    "width": 1365,
+    "height": 2048,
+    "alt": "A narrow road through a tall tree-lined avenue",
+    "caption": "A narrow road through a tall tree-lined avenue",
+    "group": "Landscape and sky",
+    "srcSet": [
+      {
+        "w": 480,
+        "src": "/images/photography/ph-forest-road-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/images/photography/ph-forest-road-960.webp"
+      },
+      {
+        "w": 1365,
+        "src": "/images/photography/ph-forest-road-1365.webp"
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAAAQBACdASoQABgAPu1qrU8ppiQiMAgBMB2JagCdMoAJ+X5qY878GBBvAAD+9dmnJDVdeZTbFrLcOGdOsEYTQ4msEVRDZa44C6kOLeW9dr/EnpwTZm+IKqKC6Q7kCyqfPm3PWf+fQ6d1AAAA"
+  },
+  "ph-river-boats": {
+    "id": "ph-river-boats",
+    "category": "photography",
+    "width": 2048,
+    "height": 1365,
+    "alt": "Many small boats on a tree-lined waterway",
+    "caption": "Many small boats on a tree-lined waterway",
+    "group": "Landscape and sky",
+    "srcSet": [
+      {
+        "w": 480,
+        "src": "/images/photography/ph-river-boats-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/images/photography/ph-river-boats-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/images/photography/ph-river-boats-1600.webp"
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAACwAQCdASoQAAsAA4BaJQBOgBclBHIAAP7vDRo+iApwcjwIuFKrKML6nU/0YFsIUa8bKNsVsoMQWY3xVdIwrfAZ0cX/vz0ljhxfNs1NbWfLBAAA"
+  },
+  "ph-jump-rainbow": {
+    "id": "ph-jump-rainbow",
+    "category": "photography",
+    "width": 2048,
+    "height": 1365,
+    "alt": "A silhouetted figure jumping in front of a rainbow",
+    "caption": "A silhouetted figure jumping in front of a rainbow",
+    "group": "Landscape and sky",
+    "srcSet": [
+      {
+        "w": 480,
+        "src": "/images/photography/ph-jump-rainbow-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/images/photography/ph-jump-rainbow-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/images/photography/ph-jump-rainbow-1600.webp"
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAACwAQCdASoQAAsAA4BaJbACdABhwKYAAP3PWhfjRha4jq6Jas3b3RxsV5DHwyJvjDiSiApRA7pWj0rbTfnAH+MM1HR9jefnw/VVbjiysAA="
+  },
+  "ph-water-plants": {
+    "id": "ph-water-plants",
+    "category": "photography",
+    "width": 2048,
+    "height": 1365,
+    "alt": "Floating aquatic plants on shallow water",
+    "caption": "Floating aquatic plants on shallow water",
+    "group": "Field and still life",
+    "srcSet": [
+      {
+        "w": 480,
+        "src": "/images/photography/ph-water-plants-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/images/photography/ph-water-plants-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/images/photography/ph-water-plants-1600.webp"
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAABQAgCdASoQAAsAA4BaJZAC7AYt9gcEKUCjZsAA3Nkap7IfVltTXbi02EFCtzblFK1L3iEjsLPToGU/os1u0HAHoTcWNbm8btIgQgJGu95y2VUADUlHFQp0wAA="
+  },
+  "ph-rice-hands": {
+    "id": "ph-rice-hands",
+    "category": "photography",
+    "width": 2048,
+    "height": 1365,
+    "alt": "Cupped hands holding harvested rice grains",
+    "caption": "Cupped hands holding harvested rice grains",
+    "group": "Field and still life",
+    "srcSet": [
+      {
+        "w": 480,
+        "src": "/images/photography/ph-rice-hands-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/images/photography/ph-rice-hands-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/images/photography/ph-rice-hands-1600.webp"
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAAAQAgCdASoQAAsAA4BaJagCdLoAAihg95IAAP6ilF02gmtkmKnHaREluXoonN/yJghDez2THRAqLPhXkePrvG2OLudbFqAA"
+  },
+  "ph-tea-flowers": {
+    "id": "ph-tea-flowers",
+    "category": "photography",
+    "width": 2048,
+    "height": 1365,
+    "alt": "A cup of tea on the grass beside pink flowers",
+    "caption": "A cup of tea on the grass beside pink flowers",
+    "group": "Field and still life",
+    "srcSet": [
+      {
+        "w": 480,
+        "src": "/images/photography/ph-tea-flowers-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/images/photography/ph-tea-flowers-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/images/photography/ph-tea-flowers-1600.webp"
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQAgCdASoQAAsAA4BaJbACdAEVy5NgHHAAAP7tIEHHjDMDpe7+4xB69PAXfsHxsNQC+1SrF/N3npTZv6XRJ6dXIN95iL5MvLvctQQwddtceKP/3UswmQueqVlHRwAA"
+  },
+  "ph-mortar": {
+    "id": "ph-mortar",
+    "category": "photography",
+    "width": 2048,
+    "height": 1365,
+    "alt": "A wooden mortar and pestle with fruit and spices",
+    "caption": "A wooden mortar and pestle with fruit and spices",
+    "group": "Field and still life",
+    "srcSet": [
+      {
+        "w": 480,
+        "src": "/images/photography/ph-mortar-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/images/photography/ph-mortar-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/images/photography/ph-mortar-1600.webp"
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAwAgCdASoQAAsAA4BaJZACdH8AFm/xgwg6oAD+70t4Rr/a6xwh5nJJ95RETqaAwmt8QEYM+6ZR2Hsa4RotjkUnaT/AdCXLsSvoBdtagMOAAA=="
+  }
+}

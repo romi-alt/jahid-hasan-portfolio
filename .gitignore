@@ -39,3 +39,12 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# PRIVATE — original documents, transcripts, certificates, verification data, denylist. Never commit or deploy.
+/private-source/
+# test and build by-products
+/test-results/
+/playwright-report/
+/blob-report/
+/dist/
+*.zip
