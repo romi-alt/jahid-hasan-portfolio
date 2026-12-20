@@ -1,6 +1,6 @@
 # Project status
 
-**As of 19 December 2026 (Session 01 complete):** the build is complete and tested locally. **Not deployed, not published, no accounts created, no emails sent.**
+**As of 19 December 2026 (Session 01 complete):** the build is complete and tested locally. **Deployed to https://jahidhassan.site on Hostinger (Cloud plan) on 20 December 2026, still `noindex`.** Hosting: Git build of `main` (Next.js static export, output `out`, build preset "other"), auto-redeploy on every push to `main`, env `NEXT_PUBLIC_SITE_URL=https://jahidhassan.site`, HTTPS active with redirect. No emails sent.
 
 ## Done
 
@@ -27,7 +27,11 @@
 5. The domain to deploy to
 6. Sign-off on `private-source/audit/06-approval-checklist.md`
 
-## To go live (needs explicit approval)
+## To open the site to search engines (needs explicit approval, after Jahid answers `session-01/JAHID-CONFIRMATION-QUESTIONNAIRE.md`)
+
+Set `NEXT_PUBLIC_ALLOW_INDEXING=true` in the site's Node.js environment variables and redeploy. Notes: `next.config.ts` runs Turbopack loaders in worker threads because Hostinger's build sandbox blocks loopback TCP.
+
+## Original go-live steps (superseded for hosting)
 
 1. Choose a host and domain (see `docs/deployment.md`).
 2. Build with `NEXT_PUBLIC_SITE_URL=https://<domain> NEXT_PUBLIC_ALLOW_INDEXING=true`.
