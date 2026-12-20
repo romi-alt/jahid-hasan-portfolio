@@ -11,6 +11,8 @@ const nextConfig: NextConfig = {
   images: { unoptimized: true },
   productionBrowserSourceMaps: false,
   poweredByHeader: false,
+  // Run Turbopack loaders (Tailwind) in worker threads: some build sandboxes, e.g. Hostinger's, block the loopback TCP connection they otherwise use.
+  experimental: { turbopackPluginRuntimeStrategy: "workerThreads" },
   turbopack: {
     rules: {
       "*.css": {
